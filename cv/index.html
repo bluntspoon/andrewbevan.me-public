@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrew Bevan — CV</title>
+<meta name="description" content="Andrew Bevan, Software Architect, Games Platform and Lead Architect, Jackpots at Derivco. CV.">
+<style>
+  :root { --ink:#111820; --muted:#5a6470; --rule:#d9dee4; --accent:#0b62b8; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:#eef1f4; color:var(--ink);
+         font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         font-size: 10.5pt; line-height: 1.42; }
+  .sheet { background:#fff; max-width: 210mm; margin: 18px auto; padding: 16mm 15mm 14mm; }
+  a { color: var(--accent); text-decoration: none; }
+  header.cv-head { display:flex; justify-content:space-between; align-items:flex-start; gap:16px;
+                   border-bottom: 2px solid var(--ink); padding-bottom: 10px; }
+  h1 { font-size: 22pt; line-height: 1.05; margin: 0 0 3px; letter-spacing: -0.02em; }
+  .role { font-size: 10.5pt; color: var(--muted); margin: 0; }
+  .contact { text-align: right; font-size: 8.6pt; line-height: 1.5; color: var(--muted); white-space: nowrap; }
+  .contact a { color: var(--ink); }
+  h2 { font-size: 8.4pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+       margin: 14px 0 6px; border-bottom: 1px solid var(--rule); padding-bottom: 3px; }
+  p { margin: 0 0 6px; }
+  .job { margin-bottom: 9px; page-break-inside: avoid; }
+  .job-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .job-title { font-weight: 700; font-size: 10.8pt; margin: 0; }
+  .job-co { color: var(--muted); font-weight: 400; }
+  .job-when { font-size: 8.8pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .job ul { margin: 3px 0 0; padding-left: 14px; }
+  .job li { margin: 0 0 2px; }
+  .two-col { display:grid; grid-template-columns: 1fr 1fr; gap: 6px 26px; }
+  .skill-row { display:grid; grid-template-columns: 135px 1fr; gap: 10px; margin-bottom: 3px; font-size: 9.4pt; }
+  .skill-row dt { font-weight: 600; color: var(--muted); }
+  .skill-row dd { margin: 0; }
+  .list-row { display:flex; justify-content:space-between; gap:12px; font-size: 9.6pt; margin-bottom: 2px; }
+  .list-row span:last-child { color: var(--muted); white-space: nowrap; }
+  .cols { display:grid; grid-template-columns: 1fr 1fr; gap: 0 26px; }
+  footer.cv-foot { margin-top: 14px; border-top: 1px solid var(--rule); padding-top: 6px;
+                   font-size: 8pt; color: var(--muted); display:flex; justify-content:space-between; }
+  @page { size: A4; margin: 12mm 12mm; }
+  @media print {
+    body { background:#fff; font-size: 9.6pt; }
+    .sheet { margin:0; padding:0; max-width:none; }
+    a { color: var(--ink); }
+    h2 { margin-top: 10px; }
+  }
+  @media screen and (max-width: 640px) {
+    .sheet { margin:0; padding: 22px 16px; }
+    header.cv-head { flex-direction: column; }
+    .contact { text-align:left; white-space: normal; }
+    .two-col, .cols { display:block; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header class="cv-head">
+    <div>
+      <h1>Andrew Bevan</h1>
+      <p class="role">Software Architect, Games Platform · Lead Architect, Jackpots — Derivco</p>
+    </div>
+    <div class="contact">
+      Durban, KwaZulu-Natal, South Africa<br>
+      <a href="mailto:bluntspoon@gmail.com">bluntspoon@gmail.com</a><br>
+      <a href="https://andrewbevan.me/">andrewbevan.me</a> · <a href="https://www.linkedin.com/in/andrew-bevan">LinkedIn</a><br>
+      <a href="https://github.com/bluntspoon">github.com/bluntspoon</a>
+    </div>
+  </header>
+
+  <h2>Profile</h2>
+  <p>Software architect with nineteen years at Derivco, the last six in platform architecture and the current role
+  leading progressive jackpots architecture across a multi-region engineering team: distributed systems,
+  observability, GitOps and AI-first delivery. I modernise long-lived systems in place rather than rewriting
+  them, and I build the tools — MCP servers, automation flows, agent workflows — that make the engineers
+  around me faster.</p>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <p class="job-title">Software Architect, Games Platform · Lead Architect, Jackpots <span class="job-co">— Derivco</span></p>
+      <span class="job-when">2026 – present</span>
+    </div>
+    <ul>
+      <li>Design authority across the platform and its service domains; approver for breaking API changes and new technology adoption.</li>
+      <li>Platform foundation: distributed systems, observability and GitOps for a high-volume, regulated production system.</li>
+      <li>AI-first development loop: MCP servers that give coding agents scoped access to real systems, and automation flows that hand production investigations to an agent before anyone is paged.</li>
+      <li>Architecture coaching across regions; charter and roadmap for the jackpots platform.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <p class="job-title">Senior Software Developer, architecture work <span class="job-co">— Derivco</span></p>
+      <span class="job-when">2015 – 2026</span>
+    </div>
+    <ul>
+      <li>Architected a cloud-native game management and aggregation platform for the whole iGaming estate: single source of truth for game metadata, faster game delivery and universal aggregation, across Azure and regulated on-premises sites.</li>
+      <li>Strangled multiple legacy systems out with no downtime; modernised in place rather than rewriting.</li>
+      <li>From 2024, cross-pillar: separating responsibilities that had grown together and introducing a next-generation game-hosting platform without disrupting live systems.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <p class="job-title">Software Developer, Poker Client <span class="job-co">— Derivco</span></p>
+      <span class="job-when">2012 – 2015</span>
+    </div>
+    <ul>
+      <li>Cross-platform delivery to Web, Android, Windows and Mac with squads in two countries.</li>
+      <li>WebSockets and SharedWorkers for connection multiplexing; tournament list rewrite handling 3,000+ concurrent tournaments.</li>
+      <li>SDLC re-architecture: configuration delivered through an API and database so clients no longer needed re-rolling; lighter core-file releases.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <p class="job-title">Senior Software Tester <span class="job-co">— Derivco</span></p>
+      <span class="job-when">2009 – 2011</span>
+    </div>
+    <ul>
+      <li>Managed test teams and built the tooling that gave developers and testers leverage (Tesla Innovation Award, 2010; Best Overall Performer, 2011).</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <p class="job-title">Software Tester <span class="job-co">— Derivco</span></p>
+      <span class="job-when">2007 – 2008</span>
+    </div>
+    <ul>
+      <li>Test plans, environments, defect tracking and release documentation on one of the largest independent poker networks.</li>
+    </ul>
+  </div>
+
+  <h2>Technical skills</h2>
+  <dl style="margin:0">
+    <div class="skill-row"><dt>AI and agentic tooling</dt><dd>Claude Code, GitHub Copilot, Model Context Protocol (MCP), n8n, agent workflow design</dd></div>
+    <div class="skill-row"><dt>Languages</dt><dd>C#, .NET, TypeScript, JavaScript, PowerShell</dd></div>
+    <div class="skill-row"><dt>Platform and distributed</dt><dd>Microsoft Orleans, Apache Kafka, .NET Aspire, gRPC, SignalR, Redis, OpenTelemetry, OpenFeature</dd></div>
+    <div class="skill-row"><dt>Cloud and infrastructure</dt><dd>Azure (AKS), AWS, Cloudflare Workers (D1, KV), Terraform, Kubernetes, Helm, Argo CD, Grafana</dd></div>
+    <div class="skill-row"><dt>Data and web</dt><dd>SQL Server, EF Core, Dapper, ASP.NET, Blazor</dd></div>
+    <div class="skill-row"><dt>Delivery and testing</dt><dd>Git, GitHub Actions, Azure DevOps, Playwright, Selenium, xUnit, NUnit</dd></div>
+  </dl>
+
+  <div class="cols">
+    <section>
+      <h2>Education</h2>
+      <div class="list-row"><span>BTech, Information Technology — Durban University of Technology</span><span>2003–2006</span></div>
+      <div class="list-row"><span>Applied Project Management in IT — UNISA</span><span>2008</span></div>
+    </section>
+    <section>
+      <h2>Certifications</h2>
+      <div class="list-row"><span>Microsoft Certified: Azure Administrator Associate</span><span></span></div>
+      <div class="list-row"><span>Microsoft Certified: Azure Fundamentals</span><span></span></div>
+      <div class="list-row"><span>MCSD: Web Applications and App Builder</span><span></span></div>
+      <div class="list-row"><span>MCPD: Web Developer · MCTS: .NET Framework</span><span></span></div>
+      <div class="list-row"><span>ISEB Test Analyst (BCS)</span><span></span></div>
+    </section>
+  </div>
+
+  <h2>Selected awards</h2>
+  <div class="two-col">
+    <div class="list-row"><span>Da Vinci Innovation Award — Derivco</span><span>2012</span></div>
+    <div class="list-row"><span>Best Overall Performer — Derivco</span><span>2011</span></div>
+    <div class="list-row"><span>Tesla Innovation Award — Derivco</span><span>2010</span></div>
+    <div class="list-row"><span>Showdown Award — Derivco</span><span>2009, 2010</span></div>
+  </div>
+
+  <footer class="cv-foot">
+    <span>Andrew Bevan — CV</span>
+    <span>Updated December 2026 · andrewbevan.me/about/</span>
+  </footer>
+</main>
+</body>
+</html>
