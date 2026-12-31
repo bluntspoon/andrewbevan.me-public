@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://andrewbevan.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://andrewbevan.me/" rel="alternate" type="text/html" hreflang="en-GB" /><updated>2027-01-01T01:15:51+02:00</updated><id>https://andrewbevan.me/feed.xml</id><title type="html">Andrew Bevan</title><subtitle>Andrew Bevan, software architect in Kloof, South Africa. Writing on platform architecture, AI-first delivery, career and family life.</subtitle><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><entry><title type="html">Wrapping up 2026</title><link href="https://andrewbevan.me/personal/2026/12/31/wrapping-up-2026.html" rel="alternate" type="text/html" title="Wrapping up 2026" /><published>2026-12-31T02:00:00+02:00</published><updated>2026-12-31T02:00:00+02:00</updated><id>https://andrewbevan.me/personal/2026/12/31/wrapping-up-2026</id><content type="html" xml:base="https://andrewbevan.me/personal/2026/12/31/wrapping-up-2026.html"><![CDATA[<p>2026 was a loud, busy year. Reading back my January post and scrolling through a year of photos, it feels like we packed two years into one.</p>
+
+<h2 id="the-house-in-kloof">The house in Kloof</h2>
+
+<p>The biggest shift was buying our new house in Kloof as a family and settling into it. Between the move, the roof and plumbing, getting the solar system up and running, and turning a blank slate into ours, there was rarely a weekend without dust, tools or a half-finished job on the go.</p>
+
+<p>By December it finally felt like home: braais, lights up, and the kids and dogs taking over the garden.</p>
+
+<div class="post-gallery">
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-pool.jpg?v=2" alt="The pool and garden at the Kloof house in summer" loading="lazy" />
+    <figcaption>The Kloof house.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-house.jpg" alt="Aerial view of the Kloof house, pool and garden" loading="lazy" />
+    <figcaption>The house, from above.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-rose-pink.jpg" alt="A pink rose in bloom in the garden" loading="lazy" />
+    <figcaption>Roses in the garden.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-rose-peach.jpg" alt="Peach and pink roses by the garage doors" loading="lazy" />
+    <figcaption>Roses by the garage.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-geese.jpg" alt="Egyptian geese on the lawn by the fence" loading="lazy" />
+    <figcaption>Geese on the lawn.</figcaption>
+  </figure>
+</div>
+
+<figure class="post-figure">
+  <video controls="" playsinline="" preload="metadata" poster="/assets/images/2026/2026-12-31-wrapping-up-caracals-poster.jpg" width="704" height="392">
+    <source src="/assets/video/2026-12-31-wrapping-up-caracals.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+  <figcaption>Caracals on the road.</figcaption>
+</figure>
+
+<h2 id="work">Work</h2>
+
+<p>The headline was stepping into the Software Architect role and shipping on Jackpots. It has been a good shift in perspective: less time turning the crank on tickets, more time thinking about how the pieces fit together over the long haul.</p>
+
+<p>Three trips to Malta broke up the Durban routine nicely, and November took me to London for a week of work — plus a day at the Warner Bros. Studio Tour, Great Hall and all.</p>
+
+<div class="post-gallery">
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-malta.jpg?v=2" alt="The Mosta Rotunda in Malta under a blue sky" loading="lazy" />
+    <figcaption>Mosta, Malta.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-malta-sliema.jpg" alt="Sliema Creek and the harbour in Malta on an overcast day" loading="lazy" />
+    <figcaption>Sliema Creek, Malta.</figcaption>
+  </figure>
+</div>
+<div class="post-gallery">
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-hp-studio.jpg" alt="The Warner Bros. Studio Tour entrance with the Harry Potter mural" loading="lazy" />
+    <figcaption>Warner Bros. Studio Tour London.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-hp-hall.jpg" alt="The Great Hall at the Warner Bros. Studio Tour, dressed for Halloween" loading="lazy" />
+    <figcaption>The Great Hall, dressed for Halloween.</figcaption>
+  </figure>
+</div>
+
+<h2 id="the-homelab-and-building-together">The homelab, and building together</h2>
+
+<p>Evenings and weekends went into building things we actually use. I got the homelab properly set up, with automation running the house in the background, and leaned hard into AI tooling to move faster on side projects.</p>
+
+<p>The best part was not just what got built — it was building alongside Aidan. Watching him go from using apps to shipping his own, alongside the things we built together, was one of the highlights of the year.</p>
+
+<h2 id="family-highlights">Family highlights</h2>
+
+<ul>
+  <li><strong>Nationals and Montecasino.</strong> Both kids did really well at Gymnastics Nationals, wrapped into a great week at the Pivot Hotel: arcade runs, Gold Reef City and <em>The Murder of Roger Ackroyd</em> at the Pieter Toerien Theatre.</li>
+  <li><strong>Days out.</strong> Another trip to Happy Wanderers, blueberry picking, and proper days on the coast.</li>
+  <li><strong>Home.</strong> Festive braais, game nights, and two new puppies, Ares and Athena (German Shepherd cross Labrador), settling in with the cats.</li>
+</ul>
+
+<div class="post-gallery">
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-gold-reef-city.jpg?v=2" alt="Riders on a roller coaster at Gold Reef City" loading="lazy" />
+    <figcaption>Gold Reef City.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-gold-reef-entrance.jpg" alt="The Gold Reef City entrance canopy and ride board" loading="lazy" />
+    <figcaption>Gold Reef City, on the way in.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-blueberries.jpg" alt="Ripening blueberries on the bushes at a blueberry farm" loading="lazy" />
+    <figcaption>Blueberry picking.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-coast.jpg" alt="A fisherman on the beach with waves rolling in" loading="lazy" />
+    <figcaption>A day on the coast.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/2026/2026-12-31-wrapping-up-puppies.jpg" alt="Three puppies asleep in a huddle on a tiled floor" loading="lazy" />
+    <figcaption>The puppies, out cold.</figcaption>
+  </figure>
+</div>
+
+<h2 id="the-honest-check-in-health">The honest check-in: health</h2>
+
+<p>At the start of 2026 I wrote down the plan: fasting, calories, HIIT, blood pressure. The short version is that it did not go well. Between the move, a new role and late nights, health slipped onto the back burner.</p>
+
+<h2 id="looking-to-2027">Looking to 2027</h2>
+
+<p>Health, wealth and family. The same three as last year — this time I want to do more than write them down.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="personal" /><category term="2026" /><category term="year-in-review" /><category term="family" /><category term="career" /><category term="homelab" /><category term="health" /><summary type="html"><![CDATA[A look back at 2026: the house in Kloof, the new role, building with the family, and an honest health check-in.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2026-12-31-wrapping-up-2026.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2026-12-31-wrapping-up-2026.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">My new homelab: Home Assistant, network monitoring and Hermes in Discord</title><link href="https://andrewbevan.me/homelab/2026/09/18/homelab-home-automation-hermes.html" rel="alternate" type="text/html" title="My new homelab: Home Assistant, network monitoring and Hermes in Discord" /><published>2026-09-18T02:00:00+02:00</published><updated>2026-09-18T02:00:00+02:00</updated><id>https://andrewbevan.me/homelab/2026/09/18/homelab-home-automation-hermes</id><content type="html" xml:base="https://andrewbevan.me/homelab/2026/09/18/homelab-home-automation-hermes.html"><![CDATA[<p>I have wanted a proper homelab at home for a while — one quiet machine doing real work instead of scripts and half-finished experiments scattered across laptops. Over the past few weeks I finally put it together, and it has quickly become part of how both the house and my day run.</p>
+
+<h2 id="bazzite-and-rootless-podman">Bazzite and rootless Podman</h2>
+
+<p>The host runs <span class="tip" tabindex="0" aria-describedby="tip-bazzite">Bazzite<span class="tip__card" id="tip-bazzite" role="tooltip"><span class="tip__name">Bazzite</span><span class="tip__desc">An immutable, Fedora-based OS tuned for gaming and a reliable daily desktop.</span><a class="tip__link" href="https://bazzite.gg/" target="_blank" rel="noopener">bazzite.gg ↗</a></span></span>. Having an immutable base takes away most of the usual Linux maintenance friction: updates are clean, the OS stays predictable, and I am not slowly accumulating stray packages over time.</p>
+
+<p>Every service runs in rootless <span class="tip" tabindex="0" aria-describedby="tip-podman">Podman<span class="tip__card" id="tip-podman" role="tooltip"><span class="tip__name">Podman</span><span class="tip__desc">A daemonless container engine that runs rootless, so each service stays under its own user.</span><a class="tip__link" href="https://podman.io/" target="_blank" rel="noopener">podman.io ↗</a></span></span> containers rather than running a privileged daemon across the host. Each workload stays isolated under its own user space, configuration lives in git, and rebuilding or restarting a container after a change is straightforward. The aim was boring, reliable infrastructure that does not need babysitting every weekend.</p>
+
+<h2 id="home-assistant-and-network-monitoring">Home Assistant and network monitoring</h2>
+
+<p>The first real job for the box was running <span class="tip" tabindex="0" aria-describedby="tip-home-assistant">Home Assistant<span class="tip__card" id="tip-home-assistant" role="tooltip"><span class="tip__name">Home Assistant</span><span class="tip__desc">Open-source home automation that runs the solar, geysers and pool pump.</span><a class="tip__link" href="https://www.home-assistant.io/" target="_blank" rel="noopener">home-assistant.io ↗</a></span></span>, focused on the parts of the house that make a practical difference to power usage: solar, the geysers, and the pool pump. With inverter and battery figures coming in live, the geysers and pool pump run when there is spare solar rather than drawing blindly from the grid on fixed timers. It is simple automation, and once the rules are set, nobody in the house has to think about it.</p>
+
+<figure class="post-figure post-diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="Hand-drawn sketch of the solar geyser rule: when the battery is at 95% with 3 kW of sun spare, the upstairs geyser switches on, then the downstairs geyser, and both switch off when the sun runs short" class="hd-fig"><title>Hand-drawn sketch of the solar geyser rule: when the battery is at 95% with 3 kW of sun spare, the upstairs geyser switches on, then the downstairs geyser, and both switch off when the sun runs short</title><defs><pattern id="dots-solar" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#e3d7bf" /></pattern><filter id="rough-solar" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="11" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" /></filter></defs><rect x="0.5" y="0.5" width="959" height="329" rx="16" fill="#fbf7ee" stroke="#e6dcc8" stroke-width="1.5" /><rect x="0.5" y="0.5" width="959" height="329" rx="16" fill="url(#dots-solar)" /><g filter="url(#rough-solar)"><text x="480" y="46" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="30.2" font-weight="500" fill="#6b6257" text-anchor="middle" font-style="italic">when the battery is at 95% and 3 kW of sun is spare</text>
+<circle cx="76" cy="168" r="38" fill="#fbe6b8" stroke="#2f2a24" stroke-width="2.6" />
+<path d="M 122.0 168.0 L 126.7 168.4 L 131.3 168.3 L 136.0 168.0 L 136.0 168.3" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 108.5 200.5 L 111.9 203.8 L 115.4 206.8 L 118.4 210.4 L 118.4 210.5" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 76.0 214.0 L 76.1 218.7 L 75.6 223.3 L 76.0 228.0 L 76.3 228.0" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 43.5 200.5 L 40.2 203.8 L 37.0 207.2 L 33.6 210.4 L 33.7 210.7" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 30.0 168.0 L 25.3 167.7 L 20.7 168.2 L 16.0 168.0 L 16.0 167.7" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 43.5 135.5 L 39.9 132.4 L 36.8 128.9 L 33.6 125.6 L 33.7 125.8" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 76.0 122.0 L 75.8 117.3 L 75.8 112.7 L 76.0 108.0 L 76.1 108.0" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 108.5 135.5 L 111.7 132.0 L 114.9 128.7 L 118.4 125.6 L 118.2 125.8" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 132.0 168.0 L 134.4 168.6 L 136.9 167.4 L 139.3 168.2 L 141.7 168.3 L 144.1 168.7 L 146.6 167.3 L 149.0 167.8 L 151.4 168.2 L 153.9 167.8 L 156.3 167.3 L 158.7 168.4 L 161.1 168.6 L 163.6 168.2 L 166.0 168.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 166.0 168.0 L 161.9 166.5 L 157.8 165.1 L 153.7 163.9 L 153.8 164.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 166.0 168.0 L 162.3 170.3 L 159.0 173.1 L 155.1 175.1 L 155.2 174.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="170" y="118" width="190" height="100" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 167.0 118.0 L 197.1 119.4 L 224.3 118.1 L 251.4 120.1 L 278.6 119.8 L 305.7 118.4 L 332.9 119.5 L 360.0 118.0 L 363.0 118.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 360.0 115.0 L 357.9 151.3 L 358.8 184.7 L 360.0 218.0 L 359.0 221.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 363.0 218.0 L 332.9 218.6 L 305.7 218.5 L 278.6 220.3 L 251.4 219.6 L 224.3 218.6 L 197.1 218.8 L 170.0 218.0 L 167.0 217.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 170.0 221.0 L 169.8 184.7 L 169.5 151.3 L 170.0 118.0 L 169.8 115.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="265" y="177.28" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">battery ≥ 95%</text>
+<path d="M 362.0 168.0 L 365.6 168.2 L 369.1 167.6 L 372.7 168.2 L 376.3 168.7 L 379.9 167.6 L 383.4 167.9 L 387.0 168.1 L 390.6 167.9 L 394.1 167.4 L 397.7 168.3 L 401.3 168.4 L 404.9 168.5 L 408.4 167.9 L 412.0 168.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 412.0 168.0 L 408.2 165.8 L 404.2 164.2 L 400.0 163.1 L 400.1 163.4" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 412.0 168.0 L 408.1 169.9 L 404.2 171.8 L 400.7 174.4 L 400.7 174.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="416" y="104" width="270" height="88" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 413.0 104.0 L 443.0 104.4 L 470.0 104.4 L 497.0 104.5 L 524.0 104.1 L 551.0 105.1 L 578.0 104.0 L 605.0 104.2 L 632.0 103.2 L 659.0 103.9 L 686.0 104.0 L 689.0 104.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 686.0 101.0 L 684.6 133.3 L 684.6 162.7 L 686.0 192.0 L 685.1 195.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 689.0 192.0 L 659.0 191.3 L 632.0 192.7 L 605.0 192.7 L 578.0 192.7 L 551.0 193.0 L 524.0 192.5 L 497.0 192.9 L 470.0 193.2 L 443.0 191.6 L 416.0 192.0 L 413.0 191.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 416.0 195.0 L 416.8 162.7 L 416.6 133.3 L 416.0 104.0 L 417.0 101.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="551" y="160" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">upstairs geyser</text>
+<path d="M 551.0 194.0 L 550.6 196.4 L 550.7 198.9 L 550.4 201.3 L 550.8 203.7 L 550.9 206.1 L 551.0 208.6 L 550.3 211.0 L 550.5 213.4 L 551.3 215.9 L 551.5 218.3 L 550.8 220.7 L 550.5 223.1 L 551.4 225.6 L 551.0 228.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 551.0 228.0 L 552.7 224.0 L 554.3 220.0 L 555.5 215.8 L 555.4 215.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 551.0 228.0 L 548.6 224.4 L 546.4 220.7 L 544.3 216.9 L 544.2 216.7" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="416" y="232" width="270" height="74" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 413.0 232.0 L 443.0 231.3 L 470.0 230.4 L 497.0 230.1 L 524.0 230.6 L 551.0 229.5 L 578.0 229.7 L 605.0 230.2 L 632.0 231.1 L 659.0 231.2 L 686.0 232.0 L 689.0 232.1" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 686.0 229.0 L 685.7 256.7 L 685.2 281.3 L 686.0 306.0 L 685.4 309.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 689.0 306.0 L 659.0 305.1 L 632.0 304.6 L 605.0 305.7 L 578.0 305.1 L 551.0 304.1 L 524.0 305.0 L 497.0 304.9 L 470.0 304.9 L 443.0 304.6 L 416.0 306.0 L 413.0 305.6" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 416.0 309.0 L 415.5 281.3 L 416.7 256.7 L 416.0 232.0 L 415.3 229.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="551" y="280" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="31.4" font-weight="500" fill="#2f2a24" text-anchor="middle">downstairs geyser</text>
+<path d="M 688.0 268.0 L 692.0 267.3 L 696.0 267.3 L 700.0 267.7 L 704.0 267.3 L 708.0 267.7 L 712.0 268.5 L 716.0 267.5 L 720.0 268.1 L 724.0 268.7 L 728.0 268.4 L 732.0 268.1 L 736.0 267.6 L 740.0 267.6 L 744.0 268.0" fill="none" stroke="#6b6257" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" />
+<path d="M 744.0 268.0 L 740.1 266.1 L 736.2 264.2 L 732.6 261.8 L 732.7 262.1" fill="none" stroke="#6b6257" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 744.0 268.0 L 740.1 270.0 L 736.1 271.7 L 732.0 273.1 L 732.1 273.0" fill="none" stroke="#6b6257" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="748" y="214" width="190" height="100" rx="10" fill="#f6ded2" opacity="0.85" />
+<path d="M 745.0 214.0 L 775.1 215.1 L 802.3 215.1 L 829.4 214.9 L 856.6 215.4 L 883.7 215.1 L 910.9 214.1 L 938.0 214.0 L 941.0 215.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 938.0 211.0 L 938.5 247.3 L 939.6 280.7 L 938.0 314.0 L 937.3 317.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 941.0 314.0 L 910.9 315.1 L 883.7 314.9 L 856.6 314.3 L 829.4 314.5 L 802.3 314.3 L 775.1 314.8 L 748.0 314.0 L 745.0 313.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 748.0 317.0 L 749.5 280.7 L 749.0 247.3 L 748.0 214.0 L 748.1 211.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="843" y="259.08" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="26.9" font-weight="500" fill="#2f2a24" text-anchor="middle">sun runs short,</text>
+<text x="843" y="284.28000000000003" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="26.9" font-weight="500" fill="#2f2a24" text-anchor="middle">both switch off</text>
+<path d="M 749.5 300.0 L 734.7 299.7 L 721.3 299.4 L 708.0 300.0 L 706.5 300.3" fill="none" stroke="#6b6257" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" />
+<path d="M 708.0 301.5 L 708.4 271.2 L 707.9 242.4 L 708.1 213.6 L 708.0 184.8 L 708.0 156.0 L 707.7 154.5" fill="none" stroke="#6b6257" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" />
+<path d="M 709.5 156.0 L 701.3 156.8 L 694.7 156.5 L 688.0 156.0 L 686.5 155.5" fill="none" stroke="#6b6257" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" />
+<path d="M 688.0 156.0 L 691.4 157.4 L 694.5 159.4 L 697.9 160.8 L 697.8 161.0" fill="none" stroke="#6b6257" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 688.0 156.0 L 691.2 154.2 L 694.5 152.5 L 697.9 151.2 L 697.8 151.2" fill="none" stroke="#6b6257" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+<figcaption>Spare solar heats the geysers: upstairs first, then downstairs, and off again when the sun runs short.</figcaption>
+</figure>
+
+<p>Alongside Home Assistant sits network monitoring. I keep an eye on uptime, latency, DNS and what is active on the home network, with alerts when the fibre link drops or a local service starts misbehaving. Knowing what is happening on the LAN beats finding out something fell over when the Wi-Fi stops working halfway through the evening.</p>
+
+<figure class="post-figure post-diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" role="img" aria-label="Hand-drawn home network sketch: fibre into the router and access points, a homelab box running Home Assistant, Hermes, the devbox runner and network monitoring, wired to the solar inverter and battery, the geysers and the pool pump, with Hermes reached from Discord on a phone" class="hd-fig"><title>Hand-drawn home network sketch: fibre into the router and access points, a homelab box running Home Assistant, Hermes, the devbox runner and network monitoring, wired to the solar inverter and battery, the geysers and the pool pump, with Hermes reached from Discord on a phone</title><defs><pattern id="dots-homelab" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#e3d7bf" /></pattern><filter id="rough-homelab" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="11" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" /></filter></defs><rect x="0.5" y="0.5" width="959" height="699" rx="16" fill="#fbf7ee" stroke="#e6dcc8" stroke-width="1.5" /><rect x="0.5" y="0.5" width="959" height="699" rx="16" fill="url(#dots-homelab)" /><g filter="url(#rough-homelab)"><text x="44" y="58" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="31.4" font-weight="500" fill="#6b6257" text-anchor="start">fibre</text>
+<rect x="40" y="78" width="216" height="84" rx="10" fill="#e5eef5" opacity="0.85" />
+<path d="M 37.0 78.0 L 67.0 79.3 L 94.0 79.1 L 121.0 79.1 L 148.0 79.1 L 175.0 80.5 L 202.0 80.1 L 229.0 79.1 L 256.0 78.0 L 259.0 79.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 256.0 75.0 L 256.8 106.0 L 255.2 134.0 L 256.0 162.0 L 256.1 165.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 259.0 162.0 L 229.0 163.5 L 202.0 162.4 L 175.0 163.4 L 148.0 162.1 L 121.0 163.7 L 94.0 162.9 L 67.0 162.4 L 40.0 162.0 L 37.0 162.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 40.0 165.0 L 40.8 134.0 L 39.8 106.0 L 40.0 78.0 L 39.2 75.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="148" y="128.64" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="30.2" font-weight="500" fill="#2f2a24" text-anchor="middle">router + APs</text>
+<rect x="318" y="170" width="330" height="268" rx="10" fill="#fffdf7" opacity="0.85" />
+<path d="M 315.0 170.0 L 345.5 170.1 L 373.0 170.3 L 400.5 171.9 L 428.0 170.7 L 455.5 171.2 L 483.0 171.2 L 510.5 171.8 L 538.0 171.2 L 565.5 171.0 L 593.0 170.5 L 620.5 170.0 L 648.0 170.0 L 651.0 169.6" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 648.0 167.0 L 647.3 196.8 L 647.2 223.6 L 648.4 250.4 L 646.7 277.2 L 647.8 304.0 L 646.9 330.8 L 647.9 357.6 L 646.6 384.4 L 648.4 411.2 L 648.0 438.0 L 648.8 441.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 651.0 438.0 L 620.5 437.1 L 593.0 438.0 L 565.5 437.5 L 538.0 438.8 L 510.5 437.2 L 483.0 439.0 L 455.5 437.6 L 428.0 437.6 L 400.5 439.0 L 373.0 438.3 L 345.5 438.9 L 318.0 438.0 L 315.0 438.8" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 318.0 441.0 L 318.7 411.2 L 320.1 384.4 L 318.8 357.6 L 319.3 330.8 L 319.7 304.0 L 318.9 277.2 L 318.9 250.4 L 319.8 223.6 L 317.4 196.8 L 318.0 170.0 L 317.7 167.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="483" y="212" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="35.8" font-weight="700" fill="#2f2a24" text-anchor="middle">the homelab box</text>
+<text x="483" y="244" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="24.6" font-weight="500" fill="#6b6257" text-anchor="middle">Bazzite · rootless Podman</text>
+<rect x="332" y="264" width="144" height="66" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 329.0 264.0 L 360.8 263.2 L 389.6 264.1 L 418.4 263.9 L 447.2 263.9 L 476.0 264.0 L 479.0 264.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 476.0 261.0 L 474.6 286.0 L 474.7 308.0 L 476.0 330.0 L 475.3 333.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 479.0 330.0 L 447.2 332.1 L 418.4 331.0 L 389.6 331.7 L 360.8 331.3 L 332.0 330.0 L 329.0 329.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 332.0 333.0 L 331.9 308.0 L 331.2 286.0 L 332.0 264.0 L 331.4 261.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="404" y="306" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="23.5" font-weight="500" fill="#2f2a24" text-anchor="middle">Home Assistant</text>
+<rect x="490" y="264" width="144" height="66" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 487.0 264.0 L 518.8 263.5 L 547.6 262.7 L 576.4 262.9 L 605.2 263.6 L 634.0 264.0 L 637.0 264.6" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 634.0 261.0 L 634.6 286.0 L 634.5 308.0 L 634.0 330.0 L 634.2 333.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 637.0 330.0 L 605.2 330.2 L 576.4 331.2 L 547.6 330.6 L 518.8 330.7 L 490.0 330.0 L 487.0 331.1" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 490.0 333.0 L 489.4 308.0 L 490.6 286.0 L 490.0 264.0 L 490.9 261.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="562" y="306" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="23.5" font-weight="500" fill="#2f2a24" text-anchor="middle">Hermes</text>
+<rect x="332" y="344" width="144" height="66" rx="10" fill="#e5eef5" opacity="0.85" />
+<path d="M 329.0 344.0 L 360.8 343.7 L 389.6 342.1 L 418.4 343.1 L 447.2 343.6 L 476.0 344.0 L 479.0 344.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 476.0 341.0 L 476.9 366.0 L 477.2 388.0 L 476.0 410.0 L 476.3 413.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 479.0 410.0 L 447.2 410.6 L 418.4 411.6 L 389.6 410.7 L 360.8 409.6 L 332.0 410.0 L 329.0 408.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 332.0 413.0 L 331.1 388.0 L 331.3 366.0 L 332.0 344.0 L 331.1 341.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="404" y="386" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="23.5" font-weight="500" fill="#2f2a24" text-anchor="middle">devbox runner</text>
+<rect x="490" y="344" width="144" height="66" rx="10" fill="#f6ded2" opacity="0.85" />
+<path d="M 487.0 344.0 L 518.8 345.4 L 547.6 344.7 L 576.4 344.7 L 605.2 344.7 L 634.0 344.0 L 637.0 343.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 634.0 341.0 L 634.1 366.0 L 633.2 388.0 L 634.0 410.0 L 633.3 413.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 637.0 410.0 L 605.2 409.3 L 576.4 410.2 L 547.6 409.5 L 518.8 410.2 L 490.0 410.0 L 487.0 409.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 490.0 413.0 L 490.1 388.0 L 490.3 366.0 L 490.0 344.0 L 490.3 341.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="562" y="386" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="23.5" font-weight="500" fill="#2f2a24" text-anchor="middle">network watch</text>
+<path d="M 256.0 128.0 L 265.9 130.8 L 274.6 134.6 L 283.4 138.2 L 290.5 143.0 L 297.7 147.7 L 304.1 153.1 L 308.9 159.5 L 313.2 166.2 L 316.6 173.6 L 318.5 182.0 L 319.4 191.2 L 320.1 200.4 L 320.7 209.8 L 320.0 220.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 320.0 220.0 L 322.0 216.2 L 323.5 212.1 L 325.7 208.3 L 325.5 208.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 320.0 220.0 L 317.9 216.2 L 316.2 212.2 L 314.4 208.3 L 314.1 208.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="716" y="62" width="196" height="300" rx="10" fill="#fffdf7" opacity="0.85" />
+<path d="M 713.0 62.0 L 744.0 63.7 L 772.0 62.5 L 800.0 63.2 L 828.0 64.1 L 856.0 63.4 L 884.0 63.9 L 912.0 62.0 L 915.0 61.8" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 912.0 59.0 L 911.8 89.3 L 912.2 116.5 L 910.4 143.8 L 911.4 171.1 L 911.2 198.4 L 911.6 225.6 L 910.2 252.9 L 910.5 280.2 L 910.5 307.5 L 911.2 334.7 L 912.0 362.0 L 912.8 365.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 915.0 362.0 L 884.0 360.9 L 856.0 360.5 L 828.0 361.8 L 800.0 360.7 L 772.0 360.6 L 744.0 361.8 L 716.0 362.0 L 713.0 362.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 716.0 365.0 L 716.7 334.7 L 716.8 307.5 L 716.4 280.2 L 715.3 252.9 L 716.0 225.6 L 715.0 198.4 L 716.0 171.1 L 716.0 143.8 L 716.4 116.5 L 715.3 89.3 L 716.0 62.0 L 716.9 59.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="814" y="108" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="24.6" font-weight="500" fill="#2f2a24" text-anchor="middle">Discord on my phone</text>
+<rect x="734" y="132" width="158" height="60" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 731.0 132.0 L 760.3 131.8 L 786.7 131.1 L 813.0 130.5 L 839.3 130.4 L 865.7 132.2 L 892.0 132.0 L 895.0 131.7" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 892.0 129.0 L 892.1 152.0 L 892.8 172.0 L 892.0 192.0 L 891.2 195.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 895.0 192.0 L 865.7 190.9 L 839.3 191.7 L 813.0 191.0 L 786.7 191.8 L 760.3 191.2 L 734.0 192.0 L 731.0 191.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 734.0 195.0 L 733.7 172.0 L 733.4 152.0 L 734.0 132.0 L 734.9 129.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="813" y="170" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="26.9" font-weight="500" fill="#2f2a24" text-anchor="middle">voice note</text>
+<rect x="734" y="208" width="158" height="60" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 731.0 208.0 L 760.3 207.7 L 786.7 208.5 L 813.0 208.2 L 839.3 207.8 L 865.7 208.1 L 892.0 208.0 L 895.0 208.6" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 892.0 205.0 L 892.9 228.0 L 893.5 248.0 L 892.0 268.0 L 892.7 271.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 895.0 268.0 L 865.7 267.1 L 839.3 266.8 L 813.0 267.4 L 786.7 266.1 L 760.3 266.6 L 734.0 268.0 L 731.0 267.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 734.0 271.0 L 734.5 248.0 L 734.1 228.0 L 734.0 208.0 L 734.9 205.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="813" y="246" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="26.9" font-weight="500" fill="#2f2a24" text-anchor="middle">a thread</text>
+<rect x="734" y="284" width="158" height="60" rx="10" fill="#e5eef5" opacity="0.85" />
+<path d="M 731.0 284.0 L 760.3 284.6 L 786.7 286.7 L 813.0 286.5 L 839.3 284.9 L 865.7 284.4 L 892.0 284.0 L 895.0 282.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 892.0 281.0 L 891.7 304.0 L 892.0 324.0 L 892.0 344.0 L 891.9 347.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 895.0 344.0 L 865.7 343.8 L 839.3 345.2 L 813.0 345.5 L 786.7 345.3 L 760.3 345.2 L 734.0 344.0 L 731.0 344.8" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 734.0 347.0 L 732.7 324.0 L 733.3 304.0 L 734.0 284.0 L 733.3 281.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="813" y="322" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="26.9" font-weight="500" fill="#2f2a24" text-anchor="middle">email</text>
+<path d="M 714.0 214.0 L 713.3 222.4 L 711.7 230.2 L 711.0 238.7 L 708.5 245.6 L 705.7 252.4 L 702.1 258.5 L 698.6 264.7 L 694.3 270.3 L 688.1 274.2 L 682.4 278.6 L 674.5 281.3 L 668.1 285.1 L 660.1 287.6 L 652.0 290.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 652.0 290.0 L 656.3 290.6 L 660.5 291.5 L 664.8 292.0 L 664.9 291.9" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 652.0 290.0 L 655.0 286.9 L 658.4 284.2 L 661.5 281.2 L 661.6 281.3" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 4.5 120.0 L 16.7 119.1 L 27.3 118.9 L 38.0 120.0 L 39.5 120.6" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="44" y="466" width="252" height="148" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 41.0 466.0 L 72.0 465.1 L 100.0 464.8 L 128.0 465.2 L 156.0 466.6 L 184.0 466.5 L 212.0 465.2 L 240.0 466.4 L 268.0 465.2 L 296.0 466.0 L 299.0 466.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 296.0 463.0 L 296.2 495.6 L 293.9 525.2 L 294.3 554.8 L 296.1 584.4 L 296.0 614.0 L 296.4 617.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 299.0 614.0 L 268.0 613.9 L 240.0 614.0 L 212.0 612.6 L 184.0 613.6 L 156.0 612.9 L 128.0 612.9 L 100.0 614.4 L 72.0 614.7 L 44.0 614.0 L 41.0 614.1" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 44.0 617.0 L 44.1 584.4 L 44.1 554.8 L 45.6 525.2 L 44.9 495.6 L 44.0 466.0 L 44.2 463.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="170" y="534.26" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="31.4" font-weight="500" fill="#2f2a24" text-anchor="middle">solar inverter</text>
+<text x="170" y="563.66" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="31.4" font-weight="500" fill="#2f2a24" text-anchor="middle">and battery</text>
+<path d="M 240.0 466.0 L 250.2 468.7 L 260.7 472.5 L 270.8 474.9 L 280.8 476.4 L 290.6 476.2 L 300.4 476.5 L 310.1 476.4 L 319.3 473.5 L 328.4 470.3 L 337.3 465.5 L 346.1 460.2 L 355.0 455.5 L 363.5 448.6 L 372.0 442.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 372.0 442.0 L 367.7 442.7 L 363.4 443.3 L 359.3 444.8 L 359.2 444.5" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 372.0 442.0 L 370.5 446.1 L 368.7 450.0 L 366.3 453.7 L 366.4 453.7" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="252" y="424" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="25.8" font-weight="500" fill="#6b6257" text-anchor="middle" font-style="italic">live figures</text>
+<rect x="404" y="512" width="216" height="96" rx="10" fill="#f6ded2" opacity="0.85" />
+<path d="M 401.0 512.0 L 431.0 512.2 L 458.0 509.8 L 485.0 510.6 L 512.0 510.1 L 539.0 509.9 L 566.0 510.1 L 593.0 510.7 L 620.0 512.0 L 623.0 512.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 620.0 509.0 L 619.1 544.0 L 619.9 576.0 L 620.0 608.0 L 620.4 611.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 623.0 608.0 L 593.0 609.3 L 566.0 609.4 L 539.0 609.4 L 512.0 609.0 L 485.0 610.4 L 458.0 608.5 L 431.0 609.4 L 404.0 608.0 L 401.0 607.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 404.0 611.0 L 406.3 576.0 L 405.5 544.0 L 404.0 512.0 L 403.6 509.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="512" y="572" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="33.6" font-weight="500" fill="#2f2a24" text-anchor="middle">geysers</text>
+<rect x="700" y="512" width="216" height="96" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 697.0 512.0 L 727.0 512.1 L 754.0 511.1 L 781.0 511.2 L 808.0 511.0 L 835.0 509.8 L 862.0 510.3 L 889.0 512.5 L 916.0 512.0 L 919.0 512.6" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 916.0 509.0 L 915.5 544.0 L 915.4 576.0 L 916.0 608.0 L 917.1 611.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 919.0 608.0 L 889.0 607.8 L 862.0 608.1 L 835.0 609.0 L 808.0 610.0 L 781.0 610.0 L 754.0 608.5 L 727.0 608.8 L 700.0 608.0 L 697.0 608.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 700.0 611.0 L 700.7 576.0 L 699.8 544.0 L 700.0 512.0 L 699.7 509.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="808" y="572" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="33.6" font-weight="500" fill="#2f2a24" text-anchor="middle">pool pump</text>
+<path d="M 486.0 440.0 L 486.2 445.0 L 485.7 450.2 L 485.9 455.2 L 485.8 460.3 L 485.1 465.5 L 485.9 470.4 L 486.5 475.3 L 488.1 480.1 L 489.9 484.8 L 491.2 489.6 L 493.5 494.2 L 494.7 499.0 L 498.0 503.3 L 500.0 508.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 500.0 508.0 L 500.0 503.7 L 499.3 499.4 L 499.0 495.0 L 499.3 495.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 500.0 508.0 L 496.3 505.8 L 493.1 502.8 L 489.2 500.7 L 489.4 501.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 520.0 440.0 L 540.2 436.1 L 560.7 431.2 L 580.6 428.6 L 600.4 426.6 L 619.6 426.2 L 638.3 428.1 L 656.7 431.1 L 674.1 437.6 L 691.2 445.1 L 707.4 456.1 L 723.7 466.5 L 739.2 480.1 L 754.7 493.7 L 770.0 508.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 770.0 508.0 L 768.4 504.0 L 766.5 500.1 L 765.1 495.9 L 764.9 495.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 770.0 508.0 L 765.8 506.8 L 761.7 505.4 L 757.5 504.3 L 757.5 504.3" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="596" y="494" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="25.8" font-weight="500" fill="#6b6257" text-anchor="middle" font-style="italic">switched on spare solar</text></g></svg>
+<figcaption>The box in the middle: Home Assistant, Hermes, the devbox runner and network monitoring, with Discord on my phone as the front end.</figcaption>
+</figure>
+
+<h2 id="hermes-agent-in-discord">Hermes Agent in Discord</h2>
+
+<p>The biggest change to my daily routine has been setting up <a href="https://hermesagent.com/">Hermes Agent</a> and wiring it into a private <span class="tip" tabindex="0" aria-describedby="tip-discord">Discord<span class="tip__card" id="tip-discord" role="tooltip"><span class="tip__name">Discord</span><span class="tip__desc">Chat and voice app; its threads and voice notes became the front end for Hermes.</span><a class="tip__link" href="https://discord.com/" target="_blank" rel="noopener">discord.com ↗</a></span></span> server. Instead of opening dashboards or SSHing into the homelab for small jobs, Discord is now the front end.</p>
+
+<p>Most of the time I use it from my phone. Sending a quick voice note while walking between rooms or right after a call is much faster than typing; Hermes transcribes it, picks up the context, and gets on with it. Separate Discord threads keep each topic tidy — house admin in one, an ongoing piece of work in another — so nothing gets lost in a single scrolling channel.</p>
+
+<p>Day to day, I rely on it for tasks and email. Hermes checks my inbox, flags what needs attention, drafts responses for me to send, and reminds me to follow up when a conversation goes quiet. It is also wired into my self-hosted devbox and runner on the homelab, so I can kick off a build, check a repository, or run a job straight from a thread without sitting back down at my desk.</p>
+
+<h2 id="sandboxed-devboxes">Sandboxed devboxes</h2>
+
+<p>I run three separate rootless devbox containers on the homelab — one for me, one for my son, and one for my daughter. Each container has its own workspace directory, its own GitHub login, and an isolated network that can reach the internet but cannot see Home Assistant, the media services, or the host SSH.</p>
+
+<p>Each box runs the <span class="tip" tabindex="0" aria-describedby="tip-antigravity">Antigravity<span class="tip__card" id="tip-antigravity" role="tooltip"><span class="tip__name">Antigravity</span><span class="tip__desc">Google’s agent-first IDE and command-line coding agent.</span><a class="tip__link" href="https://antigravity.google/" target="_blank" rel="noopener">antigravity.google ↗</a></span></span> coding agent and is driven from its own Discord thread. My son has already put his to work building and shipping real projects from his thread: his own website, a 2D/3D CAD tool with photo-to-CAD import, a car-spotting app, and a workout tracker.</p>
+
+<h2 id="where-gemini-fits">Where Gemini fits</h2>
+
+<p>Most of the thinking on the box is Gemini. Hermes runs on Gemini 4 Hydrogen through my Google AI Pro plan, with DeepSeek Flash as the fallback if Gemini fails, and the coding agent on the devbox is Google Antigravity CLI, which defaults to Gemini 4 Neon — one Google plan covers both.</p>
+
+<p>I also use the Gemini Decision model for the small, cheap calls: should this alert interrupt me, is this command safe to approve, which queue does this belong in. It answers with a probability instead of a paragraph, so a call costs almost nothing, and the script caps it at 300 calls a day. Right-sized models for each job.</p>
+
+<h2 id="quiet-infrastructure">Quiet infrastructure</h2>
+
+<p>None of this is built to show off hardware specs. The house manages its own power a bit better, I can see when the network has a problem, and Hermes in Discord turns the homelab into something I genuinely use every day.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="homelab" /><category term="homelab" /><category term="home-assistant" /><category term="hermes" /><category term="discord" /><category term="automation" /><category term="networking" /><summary type="html"><![CDATA[Setting up a homelab at home with rootless Podman, Home Assistant, network monitoring, and Hermes Agent wired into Discord for daily tasks and email.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2026-09-18-homelab-home-automation-hermes.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2026-09-18-homelab-home-automation-hermes.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Barely using an IDE: Herdr, Claude Code, Copilot and git worktrees</title><link href="https://andrewbevan.me/engineering/2026/07/22/herdr-claude-copilot-worktrees.html" rel="alternate" type="text/html" title="Barely using an IDE: Herdr, Claude Code, Copilot and git worktrees" /><published>2026-07-22T02:00:00+02:00</published><updated>2026-07-22T02:00:00+02:00</updated><id>https://andrewbevan.me/engineering/2026/07/22/herdr-claude-copilot-worktrees</id><content type="html" xml:base="https://andrewbevan.me/engineering/2026/07/22/herdr-claude-copilot-worktrees.html"><![CDATA[<p>For most of my career, the IDE was where the workday lived — a couple of <span class="tip" tabindex="0" aria-describedby="tip-visual-studio">Visual Studio<span class="tip__card" id="tip-visual-studio" role="tooltip"><span class="tip__name">Visual Studio</span><span class="tip__desc">Microsoft’s full IDE, the long-time home of .NET and C# development.</span><a class="tip__link" href="https://visualstudio.microsoft.com/" target="_blank" rel="noopener">visualstudio.microsoft.com ↗</a></span></span> instances open, <span class="tip" tabindex="0" aria-describedby="tip-vs-code">VS Code<span class="tip__card" id="tip-vs-code" role="tooltip"><span class="tip__name">VS Code</span><span class="tip__desc">Microsoft’s lightweight, extensible source-code editor.</span><a class="tip__link" href="https://code.visualstudio.com/" target="_blank" rel="noopener">code.visualstudio.com ↗</a></span></span> next to them, and every task starting in an editor window. Over the past few months, that has flipped. I barely use an IDE now. Most of my dev flow happens in the terminal, inside <a href="https://herdr.dev">Herdr</a>.</p>
+
+<h2 id="coding-agents-and-harnesses">Coding agents and harnesses</h2>
+
+<p>With the uptake of different coding agents and harnesses over the past year, day-to-day development looks very different to how it did twelve months ago. Most of the interesting work has moved to CLI-based agents, and I rarely rely on just one. Different tools suit different jobs, and switching between them has become normal.</p>
+
+<p>Once you run more than one agent at a time, though, plain terminal tabs get messy fast. You end up with three or four sessions open across different branches, losing track of which one has finished, which one is waiting for approval, and where a particular change lives.</p>
+
+<h2 id="herdr-as-the-orchestration-layer">Herdr as the orchestration layer</h2>
+
+<p>Adopting <span class="tip" tabindex="0" aria-describedby="tip-herdr">Herdr<span class="tip__card" id="tip-herdr" role="tooltip"><span class="tip__name">Herdr</span><span class="tip__desc">A terminal workspace that runs and orchestrates several coding agents in panes.</span><a class="tip__link" href="https://herdr.dev/" target="_blank" rel="noopener">herdr.dev ↗</a></span></span> in my daily space fixed that. It keeps agents running in real terminal panes and sits over the top as the orchestration layer.</p>
+
+<p>I run both <span class="tip" tabindex="0" aria-describedby="tip-claude-code">Claude Code<span class="tip__card" id="tip-claude-code" role="tooltip"><span class="tip__name">Claude Code</span><span class="tip__desc">Anthropic’s terminal-based coding agent.</span><a class="tip__link" href="https://claude.com/product/claude-code" target="_blank" rel="noopener">claude.com/product/claude-code ↗</a></span></span> and <span class="tip" tabindex="0" aria-describedby="tip-copilot">GitHub Copilot<span class="tip__card" id="tip-copilot" role="tooltip"><span class="tip__name">GitHub Copilot</span><span class="tip__desc">GitHub’s AI coding assistant, in the editor and on the command line.</span><a class="tip__link" href="https://github.com/features/copilot" target="_blank" rel="noopener">github.com/features/copilot ↗</a></span></span> through Herdr. Having both in the same workspace makes it straightforward to use each where it fits best: Claude Code working through a larger refactor or architecture change in one pane, GitHub Copilot handling a smaller fix, a review pass or a quick investigation in another. Herdr tracks what each session is doing — working, idle, or blocked waiting on input — so I step in when needed instead of cycling through tabs.</p>
+
+<figure class="post-figure post-diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Hand-drawn sketch of a Herdr workspace with three agent panes, each mapped to its own git worktree, all sharing one git repository" class="hd-fig"><title>Hand-drawn sketch of a Herdr workspace with three agent panes, each mapped to its own git worktree, all sharing one git repository</title><defs><pattern id="dots-herdrws" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#e3d7bf" /></pattern><filter id="rough-herdrws" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="11" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" /></filter></defs><rect x="0.5" y="0.5" width="959" height="639" rx="16" fill="#fbf7ee" stroke="#e6dcc8" stroke-width="1.5" /><rect x="0.5" y="0.5" width="959" height="639" rx="16" fill="url(#dots-herdrws)" /><g filter="url(#rough-herdrws)"><rect x="30" y="34" width="900" height="320" rx="10" fill="#fffdf7" opacity="0.85" />
+<path d="M 27.0 34.0 L 56.5 34.4 L 82.9 33.4 L 109.4 32.9 L 135.9 33.0 L 162.4 33.1 L 188.8 33.2 L 215.3 32.4 L 241.8 33.1 L 268.2 34.1 L 294.7 33.7 L 321.2 33.1 L 347.6 33.0 L 374.1 33.5 L 400.6 33.3 L 427.1 33.4 L 453.5 33.3 L 480.0 32.0 L 506.5 32.5 L 532.9 33.7 L 559.4 34.0 L 585.9 32.5 L 612.4 33.1 L 638.8 33.1 L 665.3 32.4 L 691.8 32.5 L 718.2 32.9 L 744.7 33.0 L 771.2 33.1 L 797.6 34.3 L 824.1 32.8 L 850.6 33.5 L 877.1 33.3 L 903.5 33.1 L 930.0 34.0 L 933.0 34.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 930.0 31.0 L 929.3 60.7 L 931.0 87.3 L 930.4 114.0 L 931.4 140.7 L 930.3 167.3 L 931.2 194.0 L 930.8 220.7 L 929.9 247.3 L 930.1 274.0 L 931.2 300.7 L 931.1 327.3 L 930.0 354.0 L 930.0 357.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 933.0 354.0 L 903.5 353.6 L 877.1 354.8 L 850.6 355.3 L 824.1 353.4 L 797.6 354.5 L 771.2 355.3 L 744.7 354.1 L 718.2 354.4 L 691.8 355.9 L 665.3 355.0 L 638.8 355.2 L 612.4 354.2 L 585.9 355.5 L 559.4 355.3 L 532.9 355.3 L 506.5 355.4 L 480.0 354.6 L 453.5 354.8 L 427.1 354.9 L 400.6 355.2 L 374.1 356.0 L 347.6 354.7 L 321.2 355.3 L 294.7 354.5 L 268.2 355.6 L 241.8 354.2 L 215.3 355.6 L 188.8 355.8 L 162.4 353.9 L 135.9 354.1 L 109.4 355.5 L 82.9 354.6 L 56.5 354.9 L 30.0 354.0 L 27.0 354.3" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 30.0 357.0 L 30.1 327.3 L 29.1 300.7 L 28.6 274.0 L 28.6 247.3 L 28.6 220.7 L 28.8 194.0 L 29.0 167.3 L 30.3 140.7 L 29.2 114.0 L 29.3 87.3 L 29.4 60.7 L 30.0 34.0 L 30.3 31.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="82" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="35.8" font-weight="700" fill="#6b6257" text-anchor="start">Herdr — one workspace</text>
+<rect x="62" y="108" width="254" height="212" rx="10" fill="#e5eef5" opacity="0.85" />
+<path d="M 59.0 108.0 L 90.2 108.5 L 118.4 108.1 L 146.7 108.3 L 174.9 108.2 L 203.1 108.8 L 231.3 109.2 L 259.6 108.3 L 287.8 108.1 L 316.0 108.0 L 319.0 108.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 316.0 105.0 L 317.6 134.5 L 316.4 161.0 L 318.3 187.5 L 318.6 214.0 L 318.3 240.5 L 317.8 267.0 L 316.3 293.5 L 316.0 320.0 L 315.7 323.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 319.0 320.0 L 287.8 319.7 L 259.6 319.0 L 231.3 319.3 L 203.1 319.9 L 174.9 318.2 L 146.7 318.2 L 118.4 318.6 L 90.2 320.1 L 62.0 320.0 L 59.0 320.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 62.0 323.0 L 62.0 293.5 L 60.8 267.0 L 60.7 240.5 L 61.3 214.0 L 61.4 187.5 L 62.8 161.0 L 60.8 134.5 L 62.0 108.0 L 61.1 105.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="189.0" y="168" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="34.7" font-weight="700" fill="#2f2a24" text-anchor="middle">Claude Code</text>
+<text x="189.0" y="214" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="29.1" font-weight="500" fill="#6b6257" text-anchor="middle">big refactor</text>
+<circle cx="123.0" cy="272" r="8" fill="#3f8f5b" stroke="#2f2a24" stroke-width="1.6" />
+<text x="195.0" y="282" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="28.0" font-weight="500" fill="#6b6257" text-anchor="middle">working</text>
+<path d="M 189.0 320.0 L 189.3 325.7 L 189.0 331.4 L 189.5 337.1 L 188.5 342.9 L 189.3 348.6 L 189.6 354.3 L 189.5 360.0 L 188.5 365.7 L 188.3 371.4 L 189.0 377.1 L 188.2 382.9 L 189.4 388.6 L 189.7 394.3 L 189.0 400.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 189.0 400.0 L 190.9 396.1 L 192.9 392.3 L 195.1 388.5 L 195.0 388.6" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 189.0 400.0 L 187.1 396.1 L 185.9 391.9 L 183.8 388.1 L 183.9 388.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="340" y="108" width="254" height="212" rx="10" fill="#f6ded2" opacity="0.85" />
+<path d="M 337.0 108.0 L 368.2 107.8 L 396.4 106.9 L 424.7 108.2 L 452.9 107.2 L 481.1 107.4 L 509.3 108.5 L 537.6 106.9 L 565.8 109.0 L 594.0 108.0 L 597.0 108.6" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 594.0 105.0 L 595.8 134.5 L 594.4 161.0 L 595.1 187.5 L 596.1 214.0 L 596.7 240.5 L 596.1 267.0 L 594.1 293.5 L 594.0 320.0 L 593.1 323.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 597.0 320.0 L 565.8 320.1 L 537.6 320.0 L 509.3 320.3 L 481.1 319.3 L 452.9 320.1 L 424.7 319.3 L 396.4 319.5 L 368.2 320.0 L 340.0 320.0 L 337.0 321.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 340.0 323.0 L 338.6 293.5 L 338.5 267.0 L 337.8 240.5 L 339.3 214.0 L 338.3 187.5 L 339.6 161.0 L 340.2 134.5 L 340.0 108.0 L 340.7 105.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="467.0" y="168" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="34.7" font-weight="700" fill="#2f2a24" text-anchor="middle">GitHub Copilot</text>
+<text x="467.0" y="214" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="29.1" font-weight="500" fill="#6b6257" text-anchor="middle">small fix + tests</text>
+<circle cx="401.0" cy="272" r="8" fill="#d9772b" stroke="#2f2a24" stroke-width="1.6" />
+<text x="473.0" y="282" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="28.0" font-weight="500" fill="#6b6257" text-anchor="middle">idle</text>
+<path d="M 467.0 320.0 L 466.6 325.7 L 467.1 331.4 L 467.1 337.1 L 466.2 342.9 L 467.7 348.6 L 467.7 354.3 L 467.6 360.0 L 466.6 365.7 L 466.5 371.4 L 466.8 377.1 L 467.0 382.9 L 467.1 388.6 L 466.5 394.3 L 467.0 400.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 467.0 400.0 L 469.2 396.3 L 470.7 392.1 L 472.7 388.3 L 472.6 388.4" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 467.0 400.0 L 464.8 396.2 L 463.1 392.3 L 461.4 388.3 L 461.7 388.3" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="618" y="108" width="254" height="212" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 615.0 108.0 L 646.2 106.8 L 674.4 106.9 L 702.7 107.7 L 730.9 106.4 L 759.1 107.4 L 787.3 106.8 L 815.6 106.1 L 843.8 107.4 L 872.0 108.0 L 875.0 107.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 872.0 105.0 L 873.7 134.5 L 873.9 161.0 L 872.7 187.5 L 873.0 214.0 L 874.7 240.5 L 873.3 267.0 L 872.1 293.5 L 872.0 320.0 L 871.5 323.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 875.0 320.0 L 843.8 320.5 L 815.6 319.2 L 787.3 319.9 L 759.1 320.7 L 730.9 319.9 L 702.7 320.9 L 674.4 320.2 L 646.2 319.3 L 618.0 320.0 L 615.0 319.3" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 618.0 323.0 L 618.2 293.5 L 618.6 267.0 L 618.5 240.5 L 617.4 214.0 L 618.1 187.5 L 617.2 161.0 L 617.5 134.5 L 618.0 108.0 L 618.4 105.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="745.0" y="168" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="34.7" font-weight="700" fill="#2f2a24" text-anchor="middle">GitHub Copilot</text>
+<text x="745.0" y="214" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="29.1" font-weight="500" fill="#6b6257" text-anchor="middle">review a PR</text>
+<circle cx="679.0" cy="272" r="8" fill="#3b7ea1" stroke="#2f2a24" stroke-width="1.6" />
+<text x="751.0" y="282" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="28.0" font-weight="500" fill="#6b6257" text-anchor="middle">needs input</text>
+<path d="M 745.0 320.0 L 744.9 325.7 L 745.0 331.4 L 745.5 337.1 L 745.0 342.9 L 744.3 348.6 L 745.1 354.3 L 745.5 360.0 L 744.6 365.7 L 744.7 371.4 L 745.8 377.1 L 745.4 382.9 L 745.7 388.6 L 745.3 394.3 L 745.0 400.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 745.0 400.0 L 747.5 396.4 L 749.2 392.4 L 751.4 388.7 L 751.5 388.8" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 745.0 400.0 L 743.4 396.0 L 741.6 392.0 L 740.1 388.0 L 740.3 388.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="72" y="422" width="234" height="78" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 69.0 422.0 L 98.0 422.3 L 124.0 421.1 L 150.0 422.7 L 176.0 422.4 L 202.0 421.2 L 228.0 422.5 L 254.0 422.7 L 280.0 422.0 L 306.0 422.0 L 309.0 422.4" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 306.0 419.0 L 306.5 448.0 L 306.3 474.0 L 306.0 500.0 L 306.8 503.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 309.0 500.0 L 280.0 500.7 L 254.0 499.9 L 228.0 500.2 L 202.0 501.8 L 176.0 501.8 L 150.0 501.4 L 124.0 500.4 L 98.0 500.0 L 72.0 500.0 L 69.0 499.3" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 72.0 503.0 L 74.1 474.0 L 74.2 448.0 L 72.0 422.0 L 71.8 419.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 90 422 L 90 410 L 148 410 L 160 422" fill="#f7e9cb" stroke="#2f2a24" stroke-width="2.6" stroke-linejoin="round" />
+<text x="189" y="474" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="700" fill="#2f2a24" text-anchor="middle">feat/auth</text>
+<text x="189" y="532" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="24.6" font-weight="500" fill="#6b6257" text-anchor="middle">worktree</text>
+<rect x="350" y="422" width="234" height="78" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 347.0 422.0 L 376.0 423.4 L 402.0 422.3 L 428.0 421.8 L 454.0 423.8 L 480.0 422.9 L 506.0 423.3 L 532.0 423.1 L 558.0 421.6 L 584.0 422.0 L 587.0 421.3" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 584.0 419.0 L 585.1 448.0 L 584.0 474.0 L 584.0 500.0 L 583.0 503.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 587.0 500.0 L 558.0 499.0 L 532.0 499.5 L 506.0 499.0 L 480.0 498.1 L 454.0 499.7 L 428.0 498.8 L 402.0 498.4 L 376.0 499.7 L 350.0 500.0 L 347.0 500.7" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 350.0 503.0 L 349.0 474.0 L 349.5 448.0 L 350.0 422.0 L 351.1 419.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 368 422 L 368 410 L 426 410 L 438 422" fill="#f7e9cb" stroke="#2f2a24" stroke-width="2.6" stroke-linejoin="round" />
+<text x="467" y="474" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="700" fill="#2f2a24" text-anchor="middle">fix/retry</text>
+<text x="467" y="532" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="24.6" font-weight="500" fill="#6b6257" text-anchor="middle">worktree</text>
+<rect x="628" y="422" width="234" height="78" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 625.0 422.0 L 654.0 422.4 L 680.0 424.4 L 706.0 424.6 L 732.0 424.1 L 758.0 423.4 L 784.0 423.1 L 810.0 422.9 L 836.0 422.0 L 862.0 422.0 L 865.0 423.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 862.0 419.0 L 860.6 448.0 L 861.6 474.0 L 862.0 500.0 L 861.0 503.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 865.0 500.0 L 836.0 499.7 L 810.0 499.3 L 784.0 498.9 L 758.0 499.1 L 732.0 499.9 L 706.0 498.6 L 680.0 499.3 L 654.0 500.5 L 628.0 500.0 L 625.0 499.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 628.0 503.0 L 626.8 474.0 L 627.9 448.0 L 628.0 422.0 L 628.0 419.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 646 422 L 646 410 L 704 410 L 716 422" fill="#f7e9cb" stroke="#2f2a24" stroke-width="2.6" stroke-linejoin="round" />
+<text x="745" y="474" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="700" fill="#2f2a24" text-anchor="middle">review-pr-42</text>
+<text x="745" y="532" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="24.6" font-weight="500" fill="#6b6257" text-anchor="middle">worktree</text>
+<rect x="110" y="552" width="740" height="66" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 107.0 552.0 L 136.4 551.1 L 162.9 551.5 L 189.3 551.9 L 215.7 553.5 L 242.1 552.2 L 268.6 553.2 L 295.0 552.2 L 321.4 553.5 L 347.9 554.3 L 374.3 554.7 L 400.7 553.3 L 427.1 554.3 L 453.6 554.1 L 480.0 554.9 L 506.4 554.2 L 532.9 554.1 L 559.3 554.3 L 585.7 553.4 L 612.1 554.1 L 638.6 554.0 L 665.0 552.6 L 691.4 553.3 L 717.9 553.0 L 744.3 552.8 L 770.7 553.0 L 797.1 552.0 L 823.6 552.5 L 850.0 552.0 L 853.0 551.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 850.0 549.0 L 850.6 574.0 L 849.5 596.0 L 850.0 618.0 L 849.6 621.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 853.0 618.0 L 823.6 618.4 L 797.1 617.7 L 770.7 616.7 L 744.3 616.2 L 717.9 617.6 L 691.4 616.8 L 665.0 616.8 L 638.6 615.7 L 612.1 616.8 L 585.7 615.8 L 559.3 615.1 L 532.9 615.2 L 506.4 616.1 L 480.0 615.7 L 453.6 616.8 L 427.1 616.4 L 400.7 615.2 L 374.3 616.5 L 347.9 616.9 L 321.4 615.7 L 295.0 615.6 L 268.6 616.4 L 242.1 615.8 L 215.7 616.7 L 189.3 617.7 L 162.9 616.5 L 136.4 618.8 L 110.0 618.0 L 107.0 617.4" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 110.0 621.0 L 110.5 596.0 L 109.7 574.0 L 110.0 552.0 L 111.0 549.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480" y="596" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="33.6" font-weight="500" fill="#2f2a24" text-anchor="middle">one git repository — the same history</text>
+<path d="M 188.0 531.8 L 216.5 538.5 L 244.3 543.2 L 272.1 547.9 L 300.0 552.0 L 300.9 552.6" fill="none" stroke="#6b6257" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 467.6 531.2 L 462.7 539.0 L 457.8 545.5 L 452.9 552.0 L 452.9 553.0" fill="none" stroke="#6b6257" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 746.0 531.9 L 717.1 535.6 L 689.1 538.1 L 661.2 542.0 L 633.6 547.4 L 605.8 552.0 L 604.8 551.4" fill="none" stroke="#6b6257" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+<figcaption>Each agent runs in its own Herdr pane and its own worktree, all backed by the same git repository.</figcaption>
+</figure>
+
+<h2 id="pairing-it-with-git-worktrees">Pairing it with git worktrees</h2>
+
+<p>The thing that makes this a solid workflow for any developer is combining it with <span class="tip" tabindex="0" aria-describedby="tip-git-worktrees">git worktrees<span class="tip__card" id="tip-git-worktrees" role="tooltip"><span class="tip__name">git worktrees</span><span class="tip__desc">Extra working directories sharing one repository’s history, one branch each.</span><a class="tip__link" href="https://git-scm.com/docs/git-worktree" target="_blank" rel="noopener">git-scm.com/docs/git-worktree ↗</a></span></span>.</p>
+
+<p>Pointing multiple agents at the same working directory causes obvious problems: colliding edits, tangled diffs, and branches stepping on each other. Git worktrees give each task its own directory and branch while sharing the same underlying git history.</p>
+
+<p>In practice, that means I spin up a worktree inside Herdr for each piece of work and run Claude Code or Copilot inside that isolated space. One session can work on a feature branch while another investigates a bug or adds tests somewhere else, without touching the same files. When a branch is ready, I review the diff, run the build and tests, merge it, and remove the worktree. No stashing, no branch juggling, and no half-finished changes getting mixed together.</p>
+
+<figure class="post-figure post-diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-label="Hand-drawn five-step loop: pick a task, make a worktree and branch, the agent works in its own folder, review the diff and run the build, merge and remove the worktree, then start the next task" class="hd-fig"><title>Hand-drawn five-step loop: pick a task, make a worktree and branch, the agent works in its own folder, review the diff and run the build, merge and remove the worktree, then start the next task</title><defs><pattern id="dots-loop" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#e3d7bf" /></pattern><filter id="rough-loop" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="11" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" /></filter></defs><rect x="0.5" y="0.5" width="959" height="449" rx="16" fill="#fbf7ee" stroke="#e6dcc8" stroke-width="1.5" /><rect x="0.5" y="0.5" width="959" height="449" rx="16" fill="url(#dots-loop)" /><g filter="url(#rough-loop)"><rect x="36" y="70" width="256" height="118" rx="10" fill="#e5eef5" opacity="0.85" />
+<path d="M 33.0 70.0 L 64.4 69.6 L 92.9 70.1 L 121.3 69.3 L 149.8 68.9 L 178.2 68.6 L 206.7 69.4 L 235.1 69.6 L 263.6 68.8 L 292.0 70.0 L 295.0 69.4" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 292.0 67.0 L 292.9 99.5 L 291.6 129.0 L 292.2 158.5 L 292.0 188.0 L 291.0 191.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 295.0 188.0 L 263.6 187.8 L 235.1 188.2 L 206.7 186.9 L 178.2 186.7 L 149.8 187.3 L 121.3 187.0 L 92.9 187.1 L 64.4 188.5 L 36.0 188.0 L 33.0 187.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 36.0 191.0 L 34.6 158.5 L 33.6 129.0 L 35.4 99.5 L 36.0 70.0 L 36.7 67.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="164.0" y="138.28" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">1 · pick a task</text>
+<rect x="336" y="70" width="300" height="118" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 333.0 70.0 L 363.3 70.4 L 390.5 68.9 L 417.8 70.7 L 445.1 70.3 L 472.4 70.0 L 499.6 70.9 L 526.9 70.2 L 554.2 70.1 L 581.5 70.5 L 608.7 69.5 L 636.0 70.0 L 639.0 68.9" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 636.0 67.0 L 634.1 99.5 L 633.7 129.0 L 634.7 158.5 L 636.0 188.0 L 636.6 191.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 639.0 188.0 L 608.7 187.8 L 581.5 187.0 L 554.2 187.7 L 526.9 186.9 L 499.6 189.0 L 472.4 187.3 L 445.1 188.6 L 417.8 188.7 L 390.5 189.1 L 363.3 187.6 L 336.0 188.0 L 333.0 188.4" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 336.0 191.0 L 337.1 158.5 L 338.1 129.0 L 336.5 99.5 L 336.0 70.0 L 336.6 67.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="486.0" y="123.055" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">2 · new worktree</text>
+<text x="486.0" y="153.50500000000002" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">and branch</text>
+<rect x="680" y="70" width="244" height="118" rx="10" fill="#e6f0e4" opacity="0.85" />
+<path d="M 677.0 70.0 L 707.1 71.4 L 734.2 70.6 L 761.3 70.7 L 788.4 72.1 L 815.6 72.6 L 842.7 70.7 L 869.8 70.6 L 896.9 70.4 L 924.0 70.0 L 927.0 70.2" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 924.0 67.0 L 923.6 99.5 L 925.5 129.0 L 923.9 158.5 L 924.0 188.0 L 925.0 191.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 927.0 188.0 L 896.9 186.8 L 869.8 187.2 L 842.7 185.3 L 815.6 186.8 L 788.4 186.7 L 761.3 187.1 L 734.2 187.0 L 707.1 188.3 L 680.0 188.0 L 677.0 188.4" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 680.0 191.0 L 680.3 158.5 L 681.6 129.0 L 682.3 99.5 L 680.0 70.0 L 680.0 67.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="802.0" y="123.055" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">3 · agent works in</text>
+<text x="802.0" y="153.50500000000002" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">its own folder</text>
+<path d="M 292.0 129.0 L 295.0 129.6 L 298.0 129.4 L 301.0 129.1 L 304.0 128.6 L 307.0 129.1 L 310.0 129.3 L 313.0 129.4 L 316.0 129.3 L 319.0 129.7 L 322.0 128.4 L 325.0 128.7 L 328.0 128.8 L 331.0 128.9 L 334.0 129.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 334.0 129.0 L 330.1 127.0 L 326.4 124.7 L 322.5 123.0 L 322.6 122.7" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 334.0 129.0 L 330.1 130.9 L 326.1 132.6 L 322.1 134.3 L 322.2 134.4" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 636.0 129.0 L 639.0 129.0 L 642.0 129.3 L 645.0 129.5 L 648.0 129.7 L 651.0 129.3 L 654.0 129.4 L 657.0 129.4 L 660.0 129.5 L 663.0 129.6 L 666.0 128.3 L 669.0 128.3 L 672.0 128.9 L 675.0 128.8 L 678.0 129.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 678.0 129.0 L 673.9 127.4 L 670.2 125.1 L 666.4 123.2 L 666.4 123.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 678.0 129.0 L 674.2 131.0 L 670.1 132.5 L 666.2 134.5 L 666.1 134.1" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 802.0 188.0 L 802.0 194.4 L 801.4 200.9 L 801.4 207.3 L 802.7 213.7 L 802.4 220.1 L 801.6 226.6 L 802.5 233.0 L 801.5 239.4 L 802.2 245.9 L 802.5 252.3 L 801.7 258.7 L 802.6 265.1 L 802.5 271.6 L 802.0 278.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 802.0 278.0 L 803.9 274.1 L 806.0 270.3 L 808.2 266.6 L 808.5 266.4" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 802.0 278.0 L 800.2 274.1 L 798.7 270.0 L 796.9 266.1 L 797.0 266.0" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="640" y="280" width="284" height="118" rx="10" fill="#f6ded2" opacity="0.85" />
+<path d="M 637.0 280.0 L 668.4 281.4 L 696.8 280.9 L 725.2 281.9 L 753.6 281.4 L 782.0 281.8 L 810.4 280.8 L 838.8 280.7 L 867.2 280.7 L 895.6 279.8 L 924.0 280.0 L 927.0 279.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 924.0 277.0 L 925.6 309.5 L 924.7 339.0 L 923.8 368.5 L 924.0 398.0 L 923.4 401.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 927.0 398.0 L 895.6 399.1 L 867.2 398.5 L 838.8 398.5 L 810.4 399.4 L 782.0 399.9 L 753.6 397.8 L 725.2 398.8 L 696.8 398.3 L 668.4 398.6 L 640.0 398.0 L 637.0 397.1" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 640.0 401.0 L 639.7 368.5 L 638.2 339.0 L 640.2 309.5 L 640.0 280.0 L 639.9 277.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="782.0" y="333.05499999999995" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">4 · review the diff,</text>
+<text x="782.0" y="363.50499999999994" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">build and test</text>
+<rect x="286" y="280" width="310" height="118" rx="10" fill="#f7e9cb" opacity="0.85" />
+<path d="M 283.0 280.0 L 314.2 279.7 L 342.4 280.7 L 370.5 279.5 L 398.7 280.4 L 426.9 279.6 L 455.1 279.5 L 483.3 280.5 L 511.5 279.4 L 539.6 280.4 L 567.8 279.8 L 596.0 280.0 L 599.0 280.1" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 596.0 277.0 L 596.5 309.5 L 594.6 339.0 L 596.5 368.5 L 596.0 398.0 L 596.8 401.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 599.0 398.0 L 567.8 397.6 L 539.6 396.8 L 511.5 396.6 L 483.3 397.6 L 455.1 397.8 L 426.9 397.0 L 398.7 396.8 L 370.5 396.0 L 342.4 396.6 L 314.2 398.1 L 286.0 398.0 L 283.0 398.5" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 286.0 401.0 L 287.2 368.5 L 286.9 339.0 L 286.5 309.5 L 286.0 280.0 L 285.0 277.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="441.0" y="333.05499999999995" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">5 · merge, remove</text>
+<text x="441.0" y="363.50499999999994" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="32.5" font-weight="500" fill="#2f2a24" text-anchor="middle">the worktree</text>
+<path d="M 638.0 339.0 L 635.1 339.1 L 632.3 338.8 L 629.4 338.5 L 626.6 338.4 L 623.7 339.3 L 620.9 339.7 L 618.0 339.3 L 615.1 339.6 L 612.3 339.3 L 609.4 339.4 L 606.6 338.7 L 603.7 339.6 L 600.9 338.3 L 598.0 339.0" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 598.0 339.0 L 601.8 341.1 L 605.2 343.8 L 609.1 345.8 L 608.9 345.7" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 598.0 339.0 L 602.2 337.8 L 606.1 336.0 L 610.2 334.6 L 610.1 334.7" fill="none" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 287.5 339.0 L 257.0 338.3 L 228.0 337.7 L 199.0 338.4 L 170.0 339.0 L 168.5 338.3" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 170.0 340.5 L 171.4 309.6 L 170.4 280.2 L 171.4 250.8 L 170.3 221.4 L 170.0 192.0 L 170.0 190.5" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 170.0 192.0 L 168.1 195.9 L 166.5 199.9 L 164.3 203.7 L 164.0 203.7" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 170.0 192.0 L 171.4 196.1 L 174.0 199.7 L 175.7 203.7 L 175.6 203.9" fill="none" stroke="#2f2a24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="188" y="290" font-family="Caveat, Segoe Script, Bradley Hand, cursive" font-size="28.0" font-weight="500" fill="#6b6257" text-anchor="start" font-style="italic">next task</text></g></svg>
+<figcaption>The loop: a worktree and branch per task, then review, merge and tidy up before the next one.</figcaption>
+</figure>
+
+<h2 id="mostly-living-in-the-terminal">Mostly living in the terminal</h2>
+
+<p>My dev flow has changed more in the last few months than in the previous five years. I still open an IDE when I genuinely need one — a tricky debugging session, stepping through runtime state, or browsing an unfamiliar codebase — but it is no longer where I spend my day.</p>
+
+<p>Most of the work now happens in the terminal inside Herdr: scoping the task, running Claude Code and Copilot in clean worktrees, reviewing diffs, and keeping the work moving. Simple tools, cleanly orchestrated, with far less friction than keeping half a dozen heavy editor windows open.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="engineering" /><category term="ai" /><category term="herdr" /><category term="claude-code" /><category term="copilot" /><category term="git" /><category term="workflow" /><summary type="html"><![CDATA[How my daily dev workflow shifted out of the IDE into the terminal inside Herdr, orchestrating Claude Code and GitHub Copilot across git worktrees.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2026-07-22-herdr-claude-copilot-worktrees.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2026-07-22-herdr-claude-copilot-worktrees.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Officially: Software Architect, Games Platform</title><link href="https://andrewbevan.me/career/2026/05/14/software-architect-games-platform.html" rel="alternate" type="text/html" title="Officially: Software Architect, Games Platform" /><published>2026-05-14T02:00:00+02:00</published><updated>2026-05-14T02:00:00+02:00</updated><id>https://andrewbevan.me/career/2026/05/14/software-architect-games-platform</id><content type="html" xml:base="https://andrewbevan.me/career/2026/05/14/software-architect-games-platform.html"><![CDATA[<p>Today the title becomes official: <strong>Software Architect, Games Platform</strong> — with the role of <strong>Lead Architect for Jackpots</strong> — at <a href="https://derivco.com">Derivco</a>.</p>
+
+<p>It’s a step I’ve been walking toward for a long time, and one I want to mark properly. Not with a victory lap, but with a bit of honesty about the road that led here, the people who made it possible, and what I’m planning to do with the chair now that I’m in it.</p>
+
+<blockquote>
+  <p><em>Make the engineers around you faster.</em></p>
+
+  <p>Across very different stacks and very different scales, that’s been the through-line for 15 years. The title changes. The instinct doesn’t.</p>
+</blockquote>
+
+<h2 id="five-chapters-one-company">Five chapters, one company</h2>
+
+<p>I joined Derivco in January 2007 as a tester. I’m writing this in May 2026. Same company, very different person. The 19-year arc isn’t really one career — it’s five chapters, each shaped by a different platform and a different scale problem.</p>
+
+<h3 id="chapter-1--tester-then-senior-tester-20072011">Chapter 1 — Tester, then Senior Tester (2007–2011)</h3>
+
+<p>I started in QA on one of the largest independent poker networks in the world. ISEB Test Analyst (2009), then a string of internal awards — <strong>Tesla Innovation Award (2010)</strong> for tooling that gave devs and testers genuine superpowers, <strong>Best Overall Performer (2011)</strong>, <strong>Da Vinci Innovation Award (2012)</strong> for a web app that took the friction out of cross-team work allocation.</p>
+
+<p>Looking back, the pattern was already there in those first awards. Both were about the same thing: <em>the people around me were brilliant; my job was to remove the things slowing them down.</em></p>
+
+<p>That instinct never left.</p>
+
+<h3 id="chapter-2--developer-dev-lead-tech-lead-poker-client-20122019">Chapter 2 — Developer, Dev Lead, Tech Lead, Poker Client (2012–2019)</h3>
+
+<p>Cross-platform delivery to Web, Android, Windows and Mac. Squads in two countries. Real-time client at scale.</p>
+
+<p>The architectural moves I’m proudest of from this chapter:</p>
+
+<ul>
+  <li>WebSockets + SharedWorkers for client connection multiplexing — one socket per browser instead of one per tab.</li>
+  <li>A tournament list performance rewrite that supported <strong>3,000+ concurrent tournaments</strong> without buckling.</li>
+  <li>An external tournament lobby that decoupled discovery from the heavyweight client.</li>
+  <li>An SDLC re-architecture so the client could be reconfigured at runtime — <strong>without re-rolling a build</strong> for every config tweak.</li>
+</ul>
+
+<p>That last one is the one I still bring up in interviews. It wasn’t glamorous. But it gave the team back weeks of cycle time, every release cycle, forever. That’s the work I love.</p>
+
+<h3 id="chapter-3--acting-as-architect-game-management--aggregation-platform-20202025">Chapter 3 — Acting as Architect, Game Management &amp; Aggregation Platform (2020–2025)</h3>
+
+<p>This was the chapter where the <em>work</em> was architecture, even though the title hadn’t caught up yet. Officially I was acting in the role; unofficially I was making the calls.</p>
+
+<p>A cloud-native game management and aggregation platform spanning an entire iGaming estate. Hybrid hosting across Azure cloud and regulated on-prem sites. A multi-phase Business Value programme covering bet-settings governance, game-delivery streamlining, single-source-of-truth metadata, and universal game aggregation.</p>
+
+<p>The hardest and most rewarding part: <strong>strangler-replacing multiple legacy systems with zero downtime.</strong> The estate could not stop running. Players don’t care about your migration plan. The new platform had to ship in slices, behind feature flags, with the ability to fail back instantly — and the legacy could only be retired one outbound integration at a time.</p>
+
+<p>It taught me that big-bang rewrites are a fantasy and that <em>good architecture is mostly about what you choose not to break.</em></p>
+
+<h3 id="chapter-4--acting-architect-cross-pillar-20242025">Chapter 4 — Acting Architect, Cross-Pillar (2024–2025)</h3>
+
+<p>A bridge chapter, and an honest one. Still acting in the role rather than holding the title — this time on the cross-pillar work to separate game-server and player-account responsibilities and introduce a next-generation game-hosting platform, without disrupting the live wallet and player-account estate.</p>
+
+<p>Some of what we set out to build didn’t ship in the form we first designed. Pieces of it got paused, rescoped, or restarted along a different path entirely. That’s not a footnote — it’s most of what made this chapter valuable.</p>
+
+<p>The hard lessons:</p>
+
+<ul>
+  <li><strong>Sequencing beats elegance.</strong> A technically elegant plan that lands ahead of the organisational readiness for it will get overtaken by a less elegant one that lands at the right moment.</li>
+  <li><strong>Architectural integrity at organisational scale is mostly negotiation.</strong> How to draw a boundary that survives team reorgs. How to write a decision record that’s still useful in two years. How to negotiate sequencing across pillars when everyone has a legitimate priority and finite engineering capacity.</li>
+  <li><strong>A restart isn’t a failure if the second version is better.</strong> Some of the components we paused came back stronger because the first attempt forced clarity on what they actually needed to be.</li>
+  <li><strong>Less code, more conversations, more writing, more listening.</strong> This is the work, not a distraction from the work.</li>
+</ul>
+
+<p>This was the chapter that prepared me for the new role — not because everything went smoothly, but because it didn’t.</p>
+
+<h3 id="chapter-5--software-architect-games-platform--lead-architect-jackpots-2026-">Chapter 5 — Software Architect, Games Platform / Lead Architect, Jackpots (2026 →)</h3>
+
+<p>And here we are.</p>
+
+<p>Progressive jackpots is one of the highest-stakes domains in iGaming. Real money. Real regulators. Real players who will absolutely notice if a million-dollar prize doesn’t behave correctly. The systems are high-volume, latency-sensitive, and unforgiving — exactly the kind of place where architecture earns its keep.</p>
+
+<p>The focus areas going in:</p>
+
+<ul>
+  <li><strong>Platform modernisation in place</strong> — no rewrites, no big bangs, no breaking what already works.</li>
+  <li><strong>AI-first delivery</strong> — making AI-assisted development a first-class part of how the team ships, not a side experiment. (More on this below.)</li>
+  <li><strong>Distributed-systems architecture</strong> — the unglamorous foundations: idempotency, observability, backpressure, replayability.</li>
+  <li><strong>Architectural integrity</strong> — keeping the platform coherent as it evolves under pressure.</li>
+</ul>
+
+<p>Same instinct as 2010. Just a much bigger surface to apply it on.</p>
+
+<h2 id="the-ai-thread">The AI thread</h2>
+
+<p>A few people have asked why “AI-first” keeps showing up in everything I’m writing this year. The honest answer: because it’s the biggest leverage shift I’ve seen since cloud, and I’d rather be early and useful than late and defensive.</p>
+
+<p>Earlier this year I shipped a production <strong>Model Context Protocol (MCP) server</strong> that exposes enterprise game data to Copilot and Claude Code — turning AI agents into first-class participants against real enterprise systems, with proper auth and audit. It’s the most “make the engineers around me faster” piece of work I’ve done in a decade. Same instinct, completely new substrate.</p>
+
+<p>That’s the bet for this chapter: AI agents become a permanent part of the engineering org chart, and the architecture work is making sure the rails are there for them to do their best work safely.</p>
+
+<h2 id="how-i-got-here">How I got here</h2>
+
+<p>Honestly? Mostly by being lucky enough to work alongside extraordinary people for a very long time.</p>
+
+<p>Derivco has a culture of giving people room to grow into harder problems before they technically “deserve” them — and trusting that they’ll figure it out. I’ve been on the receiving end of that trust, repeatedly, for nearly two decades. Every chapter above happened because someone in leadership made a bet on me that I hadn’t yet earned. I want to repay that, now from the architect’s chair, by making the same bet on the people coming up behind me.</p>
+
+<p>A specific list of thank-yous would be both very long and unfair to whoever I forgot. So instead: <strong>if we’ve ever shipped something together, debugged something together, disagreed about an architecture decision, paired on a tricky bug, or sat through a meeting we both found pointless — thank you.</strong> This title is partly yours.</p>
+
+<h2 id="whats-next">What’s next</h2>
+
+<p>A few things I’m committing to publicly, so future-me can be held to them:</p>
+
+<ol>
+  <li><strong>Write more in the open.</strong> Long-form architecture notes have lived inside the company for years. Some of them deserve a public stream. They’ll start appearing here as soon as something can be shared without compromising the platform.</li>
+  <li><strong>Keep building the AI rails.</strong> The MCP server is one node in a much bigger graph. There’s a lot more to do on making AI agents safe, useful, and audited against real production systems.</li>
+  <li><strong>Stay close to the code.</strong> The fastest way to lose architectural credibility is to stop reading the codebase. Not happening.</li>
+  <li><strong>Make the engineers around me faster.</strong> As always.</li>
+</ol>
+
+<p>If you’d like to keep up with what I’m working on:</p>
+
+<ul>
+  <li>The full professional picture lives at <strong><a href="/about">andrewbevan.me/about</a></strong>.</li>
+  <li>Architecture notes will land here on the <strong><a href="/blog">blog</a></strong> as I write them.</li>
+  <li>The shortest path is usually <strong><a href="https://www.linkedin.com/in/andrew-bevan">LinkedIn</a></strong>.</li>
+</ul>
+
+<p>Onwards.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="career" /><category term="derivco" /><category term="architecture" /><category term="career" /><category term="jackpots" /><category term="ai" /><category term="leadership" /><category term="milestones" /><summary type="html"><![CDATA[Stepping into Software Architect, Games Platform — and Lead Architect for Jackpots — at Derivco. The 19-year arc that got me here, and what comes next.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2026-05-14-derivco-architect.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2026-05-14-derivco-architect.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Holiday reset: relax, unwind and build</title><link href="https://andrewbevan.me/personal/2026/01/11/holiday-reset.html" rel="alternate" type="text/html" title="Holiday reset: relax, unwind and build" /><published>2026-01-11T00:00:00+02:00</published><updated>2026-01-11T00:00:00+02:00</updated><id>https://andrewbevan.me/personal/2026/01/11/holiday-reset</id><content type="html" xml:base="https://andrewbevan.me/personal/2026/01/11/holiday-reset.html"><![CDATA[<p>The festive season is winding down, and I’ve done something I rarely manage: properly switched off. No work email, no side projects, no deadlines — just family.</p>
+
+<h2 id="relax-unwind-reset">Relax, unwind, reset</h2>
+
+<p>I made a point of leaving work alone for these weeks. It sounds simple, but it takes a decision: no laptop on the couch, no quick check-in. The result is that I’m going back to work refreshed and interested, rather than dragging myself back.</p>
+
+<h2 id="family-time">Family time</h2>
+
+<p>The holidays were spent at home with my wife and children: good meals, late evenings with films and games, and no schedule to keep. It reminded me that time with them is the part of the year I value most.</p>
+
+<h2 id="building-lego">Building LEGO</h2>
+
+<p>One of the quiet pleasures of the holiday was building LEGO. I built the LEGO Botanicals Wreath (10340) — 1,194 pieces of fir foliage, berries, orange slices, cinnamon and pinecones.</p>
+
+<p>There’s something satisfying about it: a pile of small pieces, simple instructions, and something worth looking at when you’re done. It’s close to meditation. It’s also a decent reminder that most things worth making are built one piece at a time.</p>
+
+<h2 id="back-to-it">Back to it</h2>
+
+<p>The holiday is over, and I’m ready for 2026: rested, interested, and with a clear idea of what I want the year to look like. Family, health, curiosity, and the patience to build things properly.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="personal" /><category term="holiday" /><category term="family" /><category term="lego" /><category term="relaxation" /><category term="reset" /><summary type="html"><![CDATA[The last day of the holidays: family time, a proper break and a LEGO build.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2026-01-11-holiday-reset.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2026-01-11-holiday-reset.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">2026: embracing change, health and new beginnings</title><link href="https://andrewbevan.me/personal/2026/01/01/new-year-2026.html" rel="alternate" type="text/html" title="2026: embracing change, health and new beginnings" /><published>2026-01-01T00:00:00+02:00</published><updated>2026-01-01T00:00:00+02:00</updated><id>https://andrewbevan.me/personal/2026/01/01/new-year-2026</id><content type="html" xml:base="https://andrewbevan.me/personal/2026/01/01/new-year-2026.html"><![CDATA[<p>2025 was a year of change and a few home truths. Here’s what I’m taking into 2026.</p>
+
+<h2 id="health">Health</h2>
+
+<p>The wake-up call came in 2025. I was diagnosed with stage 2 hypertension, and blood tests in November showed dyslipidemia. At my first weigh-in I was 140.4 kg, with a BMI of 35.8 — firmly in the obese range.</p>
+
+<p>It would be easy to file that away as numbers on a chart. I can’t. I want to be here for my family for the long run, and no career achievement makes up for poor health.</p>
+
+<p>My plan for the year:</p>
+
+<ul>
+  <li>Follow the medical advice and take the treatment seriously.</li>
+  <li>Make changes I can keep: intermittent fasting, watching calories, and weekly HIIT for cardiovascular fitness.</li>
+  <li>Keep the check-ups and monitoring going.</li>
+  <li>Be accountable — to myself, and to the people who care about me.</li>
+</ul>
+
+<h2 id="family">Family</h2>
+
+<p>Family is the reason for all of it. In 2026 I want to give them more time and more of my attention, not just my good intentions.</p>
+
+<p>We’re planning to travel together and see new places, and to make more of ordinary days at home: dinners without phones, game nights, time outside.</p>
+
+<h3 id="goodbye-kuga-hello-jetour">Goodbye Kuga, hello Jetour</h3>
+
+<p>Our Ford Kuga reached 210,000 km before the engine gave up. It’s odd to be sentimental about a car, but it carried a lot of family memories. Its replacement is a black Jetour T2 Odyssey — a fresh start, and plenty of kilometres to add.</p>
+
+<h2 id="wealth">Wealth</h2>
+
+<p>I want to make sound financial decisions: build income beyond the salary, put something aside for the children’s future, and still enjoy the present. It’s a balance, not a single number.</p>
+
+<h2 id="19-years-at-derivco">19 years at Derivco</h2>
+
+<p>I’ll mark 19 years at <a href="https://derivco.com">Derivco</a> in January. The past 18 months have changed the company a great deal, and while that has been hard at times, it has also been a catalyst.</p>
+
+<h3 id="working-smarter-with-ai">Working smarter with AI</h3>
+
+<p>AI is part of my daily work now: coding assistance, problem-solving, architecture work and optimising what we build. It’s the biggest change to how our teams work that I’ve seen.</p>
+
+<p>It has also sharpened a question I don’t have a tidy answer to: how to keep quality when everything can go faster. Speed without quality is just risk. Finding the balance between AI’s speed and the care the craft deserves is what I want to get right in 2026.</p>
+
+<h3 id="resilience-through-change">Resilience through change</h3>
+
+<p>The organisational changes of 2025 were a lesson in resilience. Saying goodbye to colleagues and friends was difficult; it also showed how much the team supports each other, and how much of Derivco’s future the people who stayed get to shape.</p>
+
+<h3 id="year-19">Year 19</h3>
+
+<p>As I start my 19th year, the work is bigger and the technology is moving faster than at any point in my career. That’s exciting. I’m grateful to the people I work with, whose ideas and determination keep me sharp.</p>
+
+<h2 id="looking-forward">Looking forward</h2>
+
+<p>2026 is about the things that actually matter: health, family, and steady progress. Here’s to a year of balance and intention.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="personal" /><category term="health" /><category term="growth" /><category term="life" /><category term="career" /><category term="derivco" /><category term="ai" /><category term="family" /><category term="resolutions" /><category term="milestones" /><category term="resilience" /><summary type="html"><![CDATA[Health, family and priorities: what 2025 changed, and what 2026 is for.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2026-01-01-new-year-2026.jpeg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2026-01-01-new-year-2026.jpeg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Navigating change at Derivco: strength through transition</title><link href="https://andrewbevan.me/career/2025/06/15/navigating-change-derivco.html" rel="alternate" type="text/html" title="Navigating change at Derivco: strength through transition" /><published>2025-06-15T02:00:00+02:00</published><updated>2025-06-15T02:00:00+02:00</updated><id>https://andrewbevan.me/career/2025/06/15/navigating-change-derivco</id><content type="html" xml:base="https://andrewbevan.me/career/2025/06/15/navigating-change-derivco.html"><![CDATA[<p>The first half of 2025 has been a period of significant change at <a href="https://derivco.com">Derivco</a>. Many talented people — colleagues and friends — have left the business. Change on that scale is never easy, and I think it deserves to be talked about honestly.</p>
+
+<h2 id="to-those-moving-on">To those moving on</h2>
+
+<p>If you’re one of the people moving on: this is not about your work, and it doesn’t undo what you built here. You were part of something real, and it goes with you into whatever comes next.</p>
+
+<p>It may not feel like it yet, but this is also a chance — to try a different path, learn something new, and find out what else you’re good at. The skills and the relationships you built at Derivco are yours; nobody can take them from you. The industry is full of opportunities for people who can do the work, and I’ve no doubt you’ll land on your feet.</p>
+
+<h2 id="to-those-staying">To those staying</h2>
+
+<p>For those of us still here, the job now looks different. We’ve said goodbye to people we liked working with, and the work hasn’t got any smaller. It’s natural to feel uncertain. Supporting each other, and being straight about what’s hard, matters more than pretending everything is fine.</p>
+
+<p>The tools have got better, particularly AI. Used well, they take the repetitive work off our plates and leave more room for judgement and design. That’s where I’m putting my time.</p>
+
+<h2 id="what-comes-next">What comes next</h2>
+
+<p>Organisations learn the same way people do: by looking squarely at what happened. The useful questions are how we support the people who stayed, how we communicate change earlier next time, and how we build something that lasts. I’m hopeful Derivco comes out of this stronger.</p>
+
+<p>To everyone affected, whether you’re leaving or staying: thank you for your work and your patience. Let’s stay in touch.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="career" /><category term="derivco" /><category term="change" /><category term="growth" /><category term="resilience" /><category term="leadership" /><summary type="html"><![CDATA[What organisational change looks like from inside a long-lived team, and how to hold steady through it.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2024-01-08-17yrs-at-derivco.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2024-01-08-17yrs-at-derivco.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">18 years at Derivco</title><link href="https://andrewbevan.me/career/2025/01/08/18yrs-at-derivco.html" rel="alternate" type="text/html" title="18 years at Derivco" /><published>2025-01-08T02:00:00+02:00</published><updated>2025-01-08T02:00:00+02:00</updated><id>https://andrewbevan.me/career/2025/01/08/18yrs-at-derivco</id><content type="html" xml:base="https://andrewbevan.me/career/2025/01/08/18yrs-at-derivco.html"><![CDATA[<p>Today marks 18 years at <a href="https://derivco.com">Derivco</a>. Last year I wrote about the <a href="https://andrewbevan.me/career/2024/01/08/17yrs-at-derivco.html">17-year milestone</a>; this year has been one of bigger change.</p>
+
+<h2 id="growth-through-change">Growth through change</h2>
+
+<p>The past year has reshaped how we work and what we’re asked to solve. Change is unsettling, but it has also been an opportunity: new problems, new ways of working, and a team that copes well under pressure.</p>
+
+<h2 id="big-challenges">Big challenges</h2>
+
+<p>Complex projects, new technologies and rethinking old processes made this a demanding year. It tested my technical skills and reminded me how much depends on the people around me and on clear communication.</p>
+
+<p>The biggest shift has been AI. Bringing AI tools into the way I work — small assists in the editor at first, now coding agents wired into real systems — has been the most interesting thing I’ve done in years. It keeps me learning.</p>
+
+<h2 id="looking-ahead">Looking ahead</h2>
+
+<p>As I start my 19th year, I’m excited about what’s next: harder problems, more AI work, and the chance to keep growing as a developer and architect.</p>
+
+<p>Thank you to the people at Derivco who make it a good place to work. Here’s to 18 years, and to what comes next.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="career" /><category term="milestones" /><category term="derivco" /><category term="ai" /><category term="growth" /><summary type="html"><![CDATA[Eighteen years at Derivco, and the AI shift reshaping how the work gets done.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2024-01-08-17yrs-at-derivco.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2024-01-08-17yrs-at-derivco.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">2025: a new year full of changes</title><link href="https://andrewbevan.me/personal/2025/01/01/new-year.html" rel="alternate" type="text/html" title="2025: a new year full of changes" /><published>2025-01-01T00:00:00+02:00</published><updated>2025-01-01T00:00:00+02:00</updated><id>https://andrewbevan.me/personal/2025/01/01/new-year</id><content type="html" xml:base="https://andrewbevan.me/personal/2025/01/01/new-year.html"><![CDATA[<p>2024 is done. It had its challenges, but I’d rather carry the lessons than the complaints.</p>
+
+<p>I’m going into 2025 with the same goals I set last year — better health, a better balance between work and home, and steady progress in my career — and a few new opportunities to test them against. I’ll be carrying the <a href="https://andrewbevan.me/personal/2024/01/01/new-year-new-me.html">goals from 2024</a> forward.</p>
+
+<p>Wishing you a healthy, happy and successful 2025.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="personal" /><category term="health" /><category term="growth" /><category term="life" /><category term="career" /><summary type="html"><![CDATA[What 2024 taught me, and what I am taking into 2025.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2025-01-01-new-year.jpeg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2025-01-01-new-year.jpeg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Turning 40</title><link href="https://andrewbevan.me/personal/2024/08/16/turning-40.html" rel="alternate" type="text/html" title="Turning 40" /><published>2024-08-16T00:00:00+02:00</published><updated>2024-08-16T00:00:00+02:00</updated><id>https://andrewbevan.me/personal/2024/08/16/turning-40</id><content type="html" xml:base="https://andrewbevan.me/personal/2024/08/16/turning-40.html"><![CDATA[<p>I turned 40 this morning. It’s the kind of birthday that makes you stop and take stock, so I’ve been thinking about where I’ve come from and what matters from here.</p>
+
+<p>I started in software fifteen-odd years ago, unsure where it would lead. I’m proud of what I’ve worked on, but the things I’m most thankful for happened outside the office.</p>
+
+<h2 id="the-path-behind-me">The path behind me</h2>
+
+<p>My career has been a run of good problems: projects worth doing, and clever people to solve them with. Every fixed bug and tidied line of code is a small win that adds up over time.</p>
+
+<p>My best work isn’t in a repository, though. My daughter is full of joy and has a real love for art; she bakes and cooks for the family and turns an ordinary meal into an occasion. My son is strong and brave, always taking on a challenge, and his interest in computers and gaming reminds me of myself at his age. Both of them do gymnastics, and watching them grow in the sport is one of my favourite things.</p>
+
+<p>And to my wife: thank you. She runs our home, homeschools our children, and gets them to every practice and competition. She has supported my career from the start, and the stability she gives us is what makes it possible. She is the foundation of our family.</p>
+
+<p><img src="https://andrewbevan.me/assets/images/2024-08-16-turning-40-family.jpg" alt="Family" title="Family" /></p>
+
+<h2 id="what-ive-learned">What I’ve learned</h2>
+
+<p>Balance is the thing. I care about my work, but nothing beats being present at home. There’s no perfect way to juggle everything; showing up with patience, consistently, gets you most of the way.</p>
+
+<p>Problems are problems, whether it’s a stubborn bug at 11pm or a child’s small crisis. I’ve learned to enjoy the solving, and that the best answers are often not the ones I planned for.</p>
+
+<h2 id="looking-ahead">Looking ahead</h2>
+
+<p>I want to keep growing as a developer and architect, and to keep travelling with my family — new places, new memories. I want to be at the gymnastics competitions, to see my daughter’s next piece of art, and to see where my son’s interest in computers takes him.</p>
+
+<p>I also want more time for the hands-on things: the garden, and making things from scratch. That’s where I switch off and think best.</p>
+
+<h2 id="thank-you">Thank you</h2>
+
+<p>To my family, friends and colleagues who have been part of these 40 years — thank you. Here’s to the next chapter.</p>]]></content><author><name>Andrew Bevan</name><email>bluntspoon@gmail.com</email></author><category term="personal" /><category term="birthday" /><category term="health" /><category term="growth" /><category term="life" /><category term="career" /><summary type="html"><![CDATA[Forty, and what matters: health, family and what comes next.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://andrewbevan.me/assets/images/featured/2024-08-16-turning-40.jpg" /><media:content medium="image" url="https://andrewbevan.me/assets/images/featured/2024-08-16-turning-40.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
